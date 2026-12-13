@@ -1,0 +1,62 @@
+/* Only what this site adds. Everything else comes from site.css, copied from syedtaha22.github.io. */
+
+.sections { display: flex; justify-content: center; }
+.tabs .tab { text-decoration: none; white-space: nowrap; }
+.filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.8rem; margin-bottom: 1.6rem; }
+
+.page-head { margin: 3.5rem 0 2rem; text-align: center; }
+.page-head h1 { font-size: clamp(2rem, 4vw, 2.6rem); }
+@media (max-width: 600px) {
+  .page-head { margin-top: 2rem; }
+  .tabs .tab { padding: 0.45rem 0.6rem; font-size: 0.8rem; }
+}
+
+.column { max-width: var(--prose); margin: 0 auto; }
+.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.8rem; margin: 0.9rem 0 1.1rem; }
+.panel .actions, .lesson-end .actions { justify-content: flex-start; margin-bottom: 0; }
+button.btn { cursor: pointer; line-height: 1.4; }
+button.btn-fill { background: var(--ink); }
+button.btn:disabled { opacity: 0.5; }
+.btn-small { padding: 0.4rem 0.95rem; font-size: 0.82rem; }
+.btn[aria-pressed="true"] { background: var(--ink); color: var(--on-ink); }
+
+.panel {
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: 0.9rem;
+  padding: 1.3rem 1.4rem;
+  margin-bottom: 1.1rem;
+}
+
+textarea, .field {
+  width: 100%;
+  font: inherit;
+  color: var(--ink);
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: 0.9rem;
+  padding: 0.7rem 1rem;
+}
+textarea { min-height: 10rem; resize: vertical; }
+.field.blank { width: 9rem; padding: 0.1rem 0.5rem; border-radius: 0.5rem; }
+textarea:focus-visible, .field:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.search-input { width: 100%; max-width: 22rem; min-width: 0; }
+
+.meta { font-family: var(--mono); font-size: 0.78rem; color: var(--muted); }
+.good { color: #2a9d5c; }
+.bad { color: var(--accent); }
+mark { background: var(--accent-tint); color: inherit; border-bottom: 2px solid var(--accent); }
+.checked { white-space: pre-wrap; }
+
+.lesson h2 { font-size: 1.3rem; margin: 2.2rem 0 0.8rem; }
+.lesson table { display: block; overflow-x: auto; border-collapse: collapse; margin: 0.6rem 0 1rem; }
+.lesson td, .lesson th { border-bottom: 1px solid var(--rule-soft); padding: 0.35rem 0.9rem 0.35rem 0; vertical-align: top; }
+.lesson td:empty { padding: 0; border: 0; }
+.lesson em { font-style: normal; color: var(--accent); }
+
+.words { list-style: none; margin: 0 auto; padding: 0; }
+.words li { display: flex; gap: 1rem; justify-content: space-between; border-bottom: 1px solid var(--rule-soft); padding: 0.6rem 0; }
+.words b { white-space: nowrap; }
+.words span { text-align: right; color: var(--muted); }
+.hide-en span { filter: blur(5px); }
+.hide-en li:hover span, .hide-en li:active span { filter: none; }
