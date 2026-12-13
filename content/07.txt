@@ -1,0 +1,175 @@
+U Le passé composé
+
+L pc-avoir | Le passé composé avec avoir
+G Le passé composé | Pour parler du passé, on utilise avoir et le participe passé. Les verbes en -er ont un participe en -é. | To talk about the past, use avoir and the past participle. Verbs in -er have a participle ending in -é.
+x J'ai mangé. | I ate.
+x Tu as travaillé. | You worked.
+G La négation | Ne et pas entourent avoir. | Ne and pas go around avoir.
+x Je n'ai pas mangé. | I did not eat.
+W hier | yesterday | O | hier
+W la semaine | the week | N | semaine
+W dernier | last | A | dernier,dernière
+W déjà | already | O | déjà
+W pour | for | O | pour
+W envoyer | to send | V | envoyé=sent
+W un message | a message | N | message,messages
+W acheter | to buy | V | acheté=bought
+W un cadeau | a present | N | cadeau,cadeaux
+A travailler | travaillé
+A manger | mangé
+A visiter | visité
+A préparer | préparé
+A regarder | regardé
+A trouver | trouvé
+A écouter | écouté
+A jouer | joué
+A parler | parlé
+P Hier, j'ai travaillé à la bibliothèque. | Yesterday, I worked at the library.
+P J'ai déjà acheté un cadeau pour Lina. | I have already bought a present for Lina.
+P J'ai envoyé un message à Marc. | I sent a message to Marc.
+--
+P La semaine dernière, nous avons visité Paris. | Last week, we visited Paris.
+P Hier soir, mon père a préparé le dîner et nous avons mangé ensemble. | Last night, my father made dinner and we ate together.
+Q Où est-ce que j'ai travaillé hier ? | À la bibliothèque | Au parc | À la maison | Au magasin
+Q Qu'est-ce que j'ai acheté ? | Un cadeau | Un message | Du pain | Un livre
+Q Quand est-ce que nous avons visité Paris ? | La semaine dernière | Hier | Demain | Aujourd'hui
+C J'___ mangé. | ai | suis | as
+C Nous avons ___. | parlé | parler | parlez
+C Ils ___ travaillé. | ont | sont | avons
+B Tu {as} déjà mangé ? | Have you already eaten?
+B Elle a {acheté} une voiture. | She bought a car.
+B {Hier}, j'ai joué au parc. | Yesterday, I played in the park.
+F I watched a film yesterday. | Hier, j'ai regardé un film. | J'ai regardé un film hier.
+F We did not find the key. | Nous n'avons pas trouvé la clé.
+K pc | Je mange du pain. | J'ai mangé du pain.
+K pc | Elle travaille beaucoup. | Elle a beaucoup travaillé. | Elle a travaillé beaucoup.
+K pc | Nous écoutons la musique. | Nous avons écouté la musique.
+
+L pc-irreguliers | Les participes irréguliers
+G Des participes irréguliers | Beaucoup de verbes importants ont un participe irrégulier : fait, pris, vu, lu, écrit, dit. | Many important verbs have an irregular participle: fait (done), pris (taken), vu (seen), lu (read), écrit (written), dit (said).
+x J'ai fait un exercice. | I did an exercise.
+x Il a pris le train. | He took the train.
+W voir | to see | V | vois=see,voit=sees,voyons=see,voyez=see,voient=see,vu=seen
+W lire | to read | V | lis=read,lit=reads,lisons=read,lisez=read,lisent=read,lu=read
+W écrire | to write | V | écris=write,écrit=written,écrivons=write,écrivez=write,écrivent=write
+W dire | to say | V | dis=say,dit=said,disons=say,dites=say,disent=say
+W un article | an article | N | article,articles
+W une lettre | a letter | N | lettre,lettres
+W jamais | never (with ne) | O | jamais
+W encore | again; pas encore: not yet | O | encore
+A faire | fait
+A prendre | pris
+A comprendre | compris
+A finir | fini
+A mettre | mis
+P Ce matin, j'ai lu un article sur l'informatique. | This morning, I read an article about computer science.
+P Puis j'ai écrit une lettre à ma mère. | Then I wrote a letter to my mother.
+P Ma mère dit toujours : « Je n'ai jamais vu Paris. » | My mother always says: "I have never seen Paris."
+P Elle veut voir la ville. | She wants to see the city.
+--
+P Mon frère n'a pas encore fini son travail. | My brother has not finished his work yet.
+Q Qu'est-ce que j'ai lu ce matin ? | Un article | Une lettre | Un livre | Un message
+Q À qui est-ce que j'ai écrit ? | À ma mère | À mon père | À Marc | Au professeur
+Q Qui n'a pas fini son travail ? | Mon frère | Ma mère | Mon père | Marie
+C J'ai ___ un livre. | lu | lire | lis
+C Tu as ___ le bus. | pris | prends | prendre
+C Je n'ai ___ vu la ville. | jamais | non | ne
+B Elle a {fait} les courses. | She has done the shopping.
+B Nous avons {vu} ton frère. | We saw your brother.
+B Il n'a pas {encore} mangé. | He has not eaten yet.
+F I have never seen the film. | Je n'ai jamais vu le film.
+F She wrote an article. | Elle a écrit un article.
+K pc | Je fais le ménage. | J'ai fait le ménage.
+K pc | Il prend son petit-déjeuner. | Il a pris son petit-déjeuner.
+K pc | Nous comprenons la question. | Nous avons compris la question.
+L pc-etre | Le passé composé avec être
+G Avec être | Aller, venir, arriver, partir, sortir, rentrer, rester, tomber et monter utilisent être. Le participe s'accorde avec le sujet. | These verbs use être. The participle agrees with the subject.
+x Il est allé à Lyon. | He went to Lyon.
+x Elle est allée à Lyon. | She went to Lyon.
+W partir | to leave | V | pars=leave,part=leaves,partons=leave,partez=leave,partent=leave,parti=left,partie=left,partis=left,parties=left
+W sortir | to go out | V | sors=go out,sort=goes out,sortons=go out,sortez=go out,sortent=go out,sorti=went out,sortie=went out,sortis=went out,sorties=went out
+W rentrer | to go back home | V | rentre=go home,rentres=go home,rentrons=go home,rentrez=go home,rentrent=go home,rentré=went home,rentrée=went home,rentrés=went home,rentrées=went home
+W tomber | to fall | V | tombe=fall,tombé=fell,tombée=fell
+W monter | to get on, to go up | V | monte=get on,monté=got on,montée=got on
+W un voyage | a trip | N | voyage,voyages
+W la plage | the beach | N | plage
+W tard | late | O | tard
+A aller | allé,allée,allés,allées
+A venir | venu,venue,venus,venues
+A arriver | arrivé,arrivée,arrivés,arrivées
+A rester | resté,restée,restés,restées
+P Samedi, Marie est montée dans le train avec Lina. | On Saturday, Marie got on the train with Lina.
+P Elles sont allées à la plage. | They went to the beach.
+P Elles sont arrivées tard. | They arrived late.
+P Le soir, elles sont sorties. | In the evening, they went out.
+P Lina est tombée dans l'eau ! | Lina fell into the water!
+--
+P Dimanche, elles sont parties tôt et elles sont rentrées à la maison. | On Sunday, they left early and went back home.
+P C'est un beau voyage. | It is a lovely trip.
+Q Où est-ce que Marie est allée ? | À la plage | Au parc | À Paris | Chez Marc
+Q Qui est tombé dans l'eau ? | Lina | Marie | Paul | Le chien
+Q Quand est-ce qu'elles sont rentrées ? | Dimanche | Samedi | Lundi | Aujourd'hui
+C Elle ___ allée au parc. | est | a | as
+C Ils sont ___. | partis | partie | parties
+C Nous ___ rentrés. | sommes | avons | êtes
+B Je {suis} resté à la maison. | I stayed at home.
+B Ils sont {arrivés} hier. | They arrived yesterday.
+B Elle est {sortie} avec ses amis. | She went out with her friends.
+F She came yesterday. | Elle est venue hier.
+F They left early. (masculine) | Ils sont partis tôt.
+K pc | Il va à la bibliothèque. | Il est allé à la bibliothèque.
+K pc | Elle rentre tard. | Elle est rentrée tard.
+K pc | Nous restons ici. | Nous sommes restés ici. | Nous sommes restées ici.
+
+L pronominaux | Les verbes pronominaux
+G Me, te, se | Ces verbes ont un pronom qui change avec le sujet : je me, tu te, il se, nous nous, vous vous, ils se. | These verbs take a pronoun that changes with the subject.
+x Je me lève. | I get up.
+x Il se couche. | He goes to bed.
+G Au passé | Au passé composé, ils utilisent être. | In the passé composé they use être.
+x Elle s'est levée. | She got up.
+W se lever | to get up | V | lève=get up,lèves=get up,levons=get up,levez=get up,lèvent=get up,lever=get up,levé=got up,levée=got up
+W se coucher | to go to bed | V | couche=go to bed,couches=go to bed,couchons=go to bed,couchez=go to bed,coucher=go to bed,couché=went to bed,couchée=went to bed
+W se réveiller | to wake up | V | réveille=wake up,réveilles=wake up,réveillé=woke up,réveillée=woke up
+W se promener | to go for a walk | V | promène=walk,promènes=walk,promenons=walk,promené=walked,promenée=walked
+W se laver | to wash | V | lave=wash,lavé=washed,lavée=washed
+W d'abord | first | O | abord,d'
+W ensuite | next | O | ensuite
+W enfin | finally | O | enfin
+A s'appeler | me,te,se
+P Le matin, je me réveille à six heures. | In the morning, I wake up at six.
+P D'abord, je me lève et je me lave. | First, I get up and wash.
+P Ensuite, je prends mon petit-déjeuner. | Next, I have breakfast.
+--
+P Le soir, je me promène dans le parc. | In the evening, I go for a walk in the park.
+P Enfin, je me couche à dix heures. | Finally, I go to bed at ten.
+P Hier, je me suis couché très tard. | Yesterday, I went to bed very late.
+Q À quelle heure est-ce que je me réveille ? | À six heures | À sept heures | À dix heures | À huit heures
+Q Où est-ce que je me promène ? | Dans le parc | Sur la plage | Dans la ville | À la maison
+Q Quand est-ce que je me suis couché très tard ? | Hier | Ce matin | Dimanche | La semaine dernière
+C Je ___ lève. | me | te | se
+C Tu ___ couches tard. | te | me | se
+C Hier, elle ___ levée tôt. | s'est | se | a
+B Il {se} réveille à sept heures. | He wakes up at seven.
+B Nous {nous} promenons le dimanche. | We go for a walk on Sundays.
+B Vous vous {couchez} tard. | You go to bed late.
+F I get up early. | Je me lève tôt.
+F She went to bed at nine. | Elle s'est couchée à neuf heures.
+K pc | Tu te réveilles tard. | Tu t'es réveillé tard. | Tu t'es réveillée tard.
+K pc | Il se couche. | Il s'est couché.
+K pc | Elle se promène. | Elle s'est promenée.
+
+L voyage-lina | Lecture : le voyage de Lina
+R La semaine dernière, Lina a fait un voyage. | Last week, Lina took a trip.
+R Elle a pris le train pour aller à Lyon. | She took the train to go to Lyon.
+R Elle est arrivée tard et elle s'est couchée. | She arrived late and went to bed.
+R Le matin, elle s'est levée tôt. | In the morning, she got up early.
+--
+R D'abord, elle a visité la ville. | First, she visited the city.
+R Ensuite, elle a mangé avec une amie. | Next, she ate with a friend.
+R Elle a acheté un cadeau pour sa mère. | She bought a present for her mother.
+R Enfin, elle est rentrée à Paris. | Finally, she went back to Paris.
+Q Comment est-ce que Lina est allée à Lyon ? | Elle a pris le train | Elle a pris le bus | Elle a pris une voiture
+Q Qu'est-ce qu'elle a fait d'abord, le matin ? | Elle a visité la ville | Elle a mangé avec une amie | Elle a acheté un cadeau
+Q Pour qui est le cadeau ? | Pour sa mère | Pour son père | Pour une amie | Pour Marc
+Q Où est-ce qu'elle est rentrée ? | À Paris | À Lyon | À Karachi | Chez son amie
+S Écris cinq phrases au passé : qu'est-ce que tu as fait hier ? | 5

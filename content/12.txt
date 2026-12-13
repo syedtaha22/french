@@ -1,0 +1,189 @@
+U L'informatique
+
+L materiel | Le matériel
+G La voix passive | Être et le participe : « les données sont copiées ». | Être plus the participle makes the passive: "les données sont copiées" (the data is copied).
+x Le programme est testé. | The program is tested.
+W un processeur | a processor | N | processeur
+W la mémoire | memory | N | mémoire
+W un disque | a disk | N | disque
+W un clavier | a keyboard | N | clavier,claviers
+W un écran | a screen | N | écran
+W rapide | fast | A | rapide,rapides
+W calculer | to calculate | V | calcule=calculates,calculent=calculate
+W une partie | a part | N | partie,parties
+A tester | testé
+A copier | copiées
+A garder | gardées
+P Un ordinateur a des parties importantes. | A computer has important parts.
+P Le processeur calcule très vite : c'est une partie très rapide. | The processor calculates very quickly: it is a very fast part.
+P La mémoire garde les données pendant que le programme fonctionne. | The memory keeps the data while the program runs.
+P Les données sont aussi gardées sur le disque. | The data is also kept on the disk.
+--
+P Avec le clavier, on écrit. Sur l'écran, on voit les réponses. | With the keyboard, we write. On the screen, we see the answers.
+P Parfois, l'écran est plein d'images. | Sometimes the screen is full of pictures.
+A voir | voit
+Q Qu'est-ce qui calcule ? | Le processeur | Le clavier | L'écran
+Q Où est-ce que les données sont gardées ? | Sur le disque | Sur le clavier | Sur l'écran
+Q Avec quoi est-ce qu'on écrit ? | Avec le clavier | Avec la mémoire | Avec le disque
+A qui | quoi
+C Les données ___ copiées. | sont | ont | est
+C Le programme est ___. | testé | tester | testes
+C Le processeur est ___. | rapide | vite | bien
+B Le {processeur} calcule. | The processor calculates.
+B La {mémoire} est pleine. | The memory is full.
+B On voit les images sur l'{écran}. | We see the pictures on the screen.
+W plein | full | A | plein,pleine
+W une image | a picture | N | image,images
+K neg | Le disque est plein. | Le disque n'est pas plein.
+K pl | Cet écran est grand. | Ces écrans sont grands.
+A cette | ces
+A un écran | écrans
+S Écris quatre phrases sur ton ordinateur. | 4
+
+L algorithmes | Les algorithmes
+G Les instructions | Pour donner des instructions, on utilise souvent l'impératif avec vous : « comparez », « répétez ». | To give instructions, French often uses the vous imperative: "comparez" (compare), "répétez" (repeat).
+x Comparez les nombres. | Compare the numbers.
+W un algorithme | an algorithm | N | algorithme,algorithmes
+W une étape | a step | N | étape,étapes
+W résoudre | to solve | V | résout=solves,résolvent=solve
+W une liste | a list | N | liste
+W un nombre | a number | N | nombre,nombres
+W trier | to sort | V | trie=sort,triez=sort,trié=sorted,triée=sorted,triés=sorted
+W comparer | to compare | V | compare=compare,comparez=compare
+W répéter | to repeat | V | répète=repeat,répétez=repeat
+W jusqu'à | until | O | jusqu'à,jusqu
+W un ordre | an order | N | ordre
+A commencer | commencez
+A changer | changez
+P Un algorithme est une liste d'étapes pour résoudre un problème. | An algorithm is a list of steps to solve a problem.
+P Voici un algorithme simple pour trier des nombres. | Here is a simple algorithm for sorting numbers.
+P D'abord, comparez les deux premiers nombres. | First, compare the first two numbers.
+P S'ils ne sont pas dans le bon ordre, changez leur place. | If they are not in the right order, swap their places.
+W premier | first | A | premier,première,premiers
+W une place | a place, a position | N | place
+--
+P Puis répétez cette étape jusqu'à la fin de la liste. | Then repeat this step until the end of the list.
+P Recommencez jusqu'à ce que la liste soit triée. | Start again until the list is sorted.
+W la fin | the end | N | fin
+W recommencer | to start again | V | recommence=start again,recommencez=start again
+Q Qu'est-ce qu'un algorithme ? | Une liste d'étapes | Un nombre | Une machine
+Q Qu'est-ce que cet algorithme fait ? | Il trie des nombres | Il copie des données | Il protège un mot de passe
+Q Qu'est-ce qu'il faut faire d'abord ? | Comparer les deux premiers nombres | Répéter la liste | Changer l'ordinateur
+C ___ les nombres. | Comparez | Comparer | Compare
+C Il faut ___ cette étape. | répéter | répétez | répète
+C La liste est ___. | triée | trier | triez
+B Un algorithme {résout} un problème. | An algorithm solves a problem.
+B Il y a trois {étapes}. | There are three steps.
+B Les nombres sont dans le bon {ordre}. | The numbers are in the right order.
+K neg | La liste est triée. | La liste n'est pas triée.
+K fut | Nous trions la liste. | Nous trierons la liste.
+A trier | trions,trierons
+S Explique un algorithme simple en quatre phrases. | 4
+
+L internet | Internet
+G Les infinitifs | Après « pour », le verbe est à l'infinitif. | After "pour" (in order to) the verb is in the infinitive.
+x Un navigateur sert à lire des pages. | A browser is used to read pages.
+W un réseau | a network | N | réseau,réseaux
+W un serveur | a server | N | serveur,serveurs
+W un site | a website | N | site,sites
+W une page | a page | N | page,pages
+W un navigateur | a browser | N | navigateur
+W un fichier | a file | N | fichier,fichiers
+W télécharger | to download | V | télécharge=download,téléchargez=download,téléchargé=downloaded
+W relier | to connect | V | relie=connects,relient=connect,reliés=connected
+W servir à | to be used for | V | sert=is used,servent=are used
+W entre eux | between them | O | eux
+P Internet est un grand réseau qui relie des millions d'ordinateurs. | The internet is a large network that connects millions of computers.
+P Ces ordinateurs sont reliés entre eux dans le monde entier. | These computers are connected to each other all over the world.
+P Un serveur est un ordinateur qui garde les pages des sites. | A server is a computer that stores the pages of websites.
+P Le navigateur sert à voir une page. | The browser is used to view a page.
+--
+P Quand on télécharge un fichier, le serveur envoie les données. | When you download a file, the server sends the data.
+A envoyer | envoie
+W un million | a million | N | million,millions
+W entier | whole | A | entier,entière
+Q Qu'est-ce qu'Internet ? | Un grand réseau | Un seul ordinateur | Un programme de musique
+Q Que garde un serveur ? | Les pages des sites | Les clés | Les claviers
+Q À quoi sert le navigateur ? | À voir des pages | À trier des nombres | À calculer
+C Un serveur sert à ___ des pages. | garder | garde | gardé
+C Les ordinateurs sont ___. | reliés | relie | relier
+C On ___ un fichier. | télécharge | téléchargé | télécharger
+B Internet est un {réseau}. | The internet is a network.
+B J'ouvre le {navigateur}. | I open the browser.
+B J'ai {téléchargé} un fichier. | I downloaded a file.
+A ouvrir | ouvre
+K pl | Le serveur envoie un fichier. | Les serveurs envoient des fichiers.
+K pc | Je télécharge le fichier. | J'ai téléchargé le fichier.
+A envoyer | envoient
+S Qu'est-ce que tu fais sur Internet ? | 4
+
+L systeme | Le système d'exploitation
+G Permettre de | « Permettre de » et un infinitif : le verbe dit ce qu'une chose rend possible. | "Permettre de" plus an infinitive says what something makes possible.
+x Il permet de lancer des programmes. | It makes it possible to launch programs.
+W un système d'exploitation | an operating system | N | système,exploitation
+W un logiciel | a piece of software | N | logiciel,logiciels
+W gérer | to manage | V | gère=manages,gèrent=manage
+W lancer | to launch | V | lance=launch,lancez=launch,lancé=launched
+W installer | to install | V | installe=install,installez=install,installé=installed
+W permettre | to allow | V | permet=allows,permettent=allow
+W en même temps | at the same time | O | même
+W connu | well known | A | connu,connus,connue
+P Le système d'exploitation est le logiciel le plus important d'un ordinateur. | The operating system is the most important software on a computer.
+P Il gère la mémoire, le processeur et les fichiers. | It manages the memory, the processor and the files.
+P Il permet de lancer plusieurs programmes en même temps. | It makes it possible to run several programs at once.
+P Linux est un système très connu et libre. | Linux is a very well known and free system.
+--
+P Vous pouvez l'installer vous-même sur un vieil ordinateur. | You can install it yourself on an old computer.
+W plusieurs | several | O | plusieurs
+A vieux | vieil
+A vous | vous-même
+Q Que gère le système d'exploitation ? | La mémoire et le processeur | La cuisine | Les vacances
+Q Qu'est-ce que Linux ? | Un système d'exploitation | Un clavier | Un réseau
+Q Où est-ce qu'on peut l'installer ? | Sur un vieil ordinateur | Sur un écran | Dans un fichier
+C Il permet ___ lancer des programmes. | de | à | pour
+C Le système ___ la mémoire. | gère | gérer | gèrent
+C Vous pouvez ___ Linux. | installer | installez | installé
+B Le système {gère} les fichiers. | The system manages the files.
+B J'ai {installé} un logiciel. | I installed some software.
+B Nous {lançons} le programme. | We are launching the program.
+A lancer | lançons
+K pc | J'installe le logiciel. | J'ai installé le logiciel.
+K subj | Tu installes le système. | Il faut que tu installes le système.
+A installer | installes
+S Quel système d'exploitation utilises-tu ? Explique pourquoi. | 4
+
+L intelligence | L'intelligence artificielle
+G Comme et grâce à | « Comme » compare. « Grâce à » donne la cause d'une chose positive. | "Comme" (like) compares. "Grâce à" (thanks to) gives the cause of something good.
+x Il apprend comme un enfant. | It learns like a child.
+W programmer | to program | V | programme=program,programmé=programmed
+W un langage | a language (of programming) | N | langage,langages
+W l'intelligence artificielle | artificial intelligence | N | intelligence,artificielle
+W un exemple | an example | N | exemple,exemples
+W reconnaître | to recognise | V | reconnaît=recognises,reconnaissent=recognise
+W un humain | a human | N | humain,humains
+W comme | like, as | O | comme
+W grâce à | thanks to | O | grâce
+W fort | strong, good at | A | fort,forte,forts
+P Pour programmer un ordinateur, on utilise un langage, par exemple Python. | To program a computer, we use a language, for example Python.
+P L'intelligence artificielle est différente : la machine apprend avec des exemples. | Artificial intelligence is different: the machine learns from examples.
+P Grâce à beaucoup d'images, elle reconnaît un chat comme un enfant. | Thanks to many pictures, it recognises a cat like a child does.
+P Elle est forte, mais elle fait aussi des erreurs. | It is powerful, but it also makes mistakes.
+--
+P Les humains doivent toujours vérifier ses réponses. | Humans must always check its answers.
+W par | by (par exemple: for example) | O | par
+W différent | different | A | différent,différente
+W vérifier | to check | V | vérifie=check,vérifiez=check,vérifié=checked
+Q Comment est-ce que la machine apprend ? | Avec des exemples | Avec un seul mot | Avec un clavier
+Q Qu'est-ce qu'elle reconnaît ? | Un chat | Un mot de passe | Une clé
+Q Qui doit vérifier les réponses ? | Les humains | Les serveurs | Les chats
+C Python est un ___. | langage | logiciel | réseau
+C Elle apprend ___ un enfant. | comme | grâce | par
+C Il faut ___ les réponses. | vérifier | vérifiez | vérifié
+B La machine {apprend} avec des exemples. | The machine learns from examples.
+B {Grâce} à toi, j'ai compris. | Thanks to you, I understood.
+B Je sais {programmer}. | I know how to program.
+K fut | La machine apprend vite. | La machine apprendra vite.
+K subj | Nous vérifions le code. | Il faut que nous vérifiions le code.
+A apprendre | apprendra
+A vérifier | vérifiions,vérifions
+S Que penses-tu de l'intelligence artificielle ? | 5

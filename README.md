@@ -1,32 +1,30 @@
 # Français
 
-A static site for learning French (A1 to B1) through reading and writing.
+I was bored, and wanted to learn French. Existing tools don't teach it the way I want to learn,
+are either paid, or just slow. So I sat with claude, and built one myself.
+
+A static site that teaches French.
 
 ## Run locally
 
-    python3 -m http.server 8000
+```sh
+python3 -m http.server 8000
+```
 
 Then open http://localhost:8000.
 
-## Rebuild the content
+When you change a file in `css/` or `js/`, raise the `?v=` number in `index.html`, or browsers may keep using the old copy.
 
-    python3 tools/build_content.py
+## Lessons
 
-The first run keeps the dictionary (~60 MB) in `.cache/`, which you can delete afterwards.
+The course is written in `content/*.txt`, one file per unit. After editing, run:
 
-## Sources
+```sh
+python3 tools/build_course.py
+```
 
-- Grammar: Tex's French Grammar, University of Texas at Austin, CC BY 3.0
-- Reading: Vikidia, CC BY-SA 3.0
-- Sentences: Tatoeba, CC BY 2.0 FR
-- Word frequency: FrequencyWords by Hermit Dave, CC BY-SA 4.0
-- Definitions: Wiktionary via kaikki.org, CC BY-SA
-- Grammar checking: LanguageTool public API
-
-A1, A2 and B1 are approximate: grammar chapters are sorted by hand, and words and
-sentences by word frequency.
+It writes `data/course.json` and reports any word used before it is taught, any repeated sentence, and anything that breaks the rule for how much English a unit may use. The format is described at the top of the script.
 
 ## Look
 
-`css/site.css`, `js/theme.js` and `fonts/` are copied from syedtaha22.github.io.
-Site-specific rules go in `css/french.css`.
+`css/site.css`, `js/theme.js` and `fonts/` are copied from syedtaha22.github.io. Site-specific rules go in `css/french.css`.

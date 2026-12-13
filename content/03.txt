@@ -1,0 +1,161 @@
+U Verbs in -er, negation, questions
+
+L er-je | I speak: verbs in -er
+G Regular -er verbs | Most verbs end in -er. Drop -er and add -e (je), -es (tu) or -e (il, elle). All three sound the same.
+x Je parle français. | I speak French.
+x Tu habites ici. | You live here.
+G À and the city | À means "in" or "at" with a city.
+x J'habite à Karachi. | I live in Karachi.
+W parler | to speak | V | parle=speak,parles=speak
+t je parle | I speak
+t tu parles | you speak
+t il parle, elle parle | he speaks, she speaks
+W habiter | to live (somewhere) | V | habite=live,habites=live
+W travailler | to work | V | travaille=work,travailles=work
+W étudier | to study | V | étudie=study,étudies=study
+W le français | French (language) | N | français
+W l'anglais | English (language) | N | anglais
+W à | in, at (a city) | O | à
+W l'informatique | computer science | N | informatique
+A je | j'
+P Je suis Paul et j'habite à Lyon. | I am Paul and I live in Lyon.
+P Je travaille à Paris. | I work in Paris.
+P Ma sœur habite à Karachi. | My sister lives in Karachi.
+P Elle étudie l'informatique. | She studies computer science.
+P Elle parle anglais et français. | She speaks English and French.
+Q Where does Paul live? | Lyon | Paris | Karachi | London
+Q Where does Paul work? | Paris | Lyon | Karachi | At home
+Q What does his sister study? | Computer science | English | French | Nothing
+C Je ___ français. | parle | parles | parlez
+C Tu ___ à Paris. | habites | habite | habiter
+C "She works" is | elle travaille | elle travailles | elle travailler
+B J'{habite} à Lyon. | I live in Lyon.
+B Il {étudie} l'informatique. | He studies computer science.
+E Tu travailles à Karachi. | You work in Karachi.
+E J'étudie le français. | I study French. | I am studying French.
+E Marie parle aussi anglais. | Marie also speaks English. | Marie speaks English too.
+F I speak French. | Je parle français.
+F She lives in Paris. | Elle habite à Paris.
+F You study computer science. (informal) | Tu étudies l'informatique.
+
+L er-pluriel | We, you and they: -er verbs
+G Plural endings | Add -ons (nous), -ez (vous) and -ent (ils, elles). The -ent is silent.
+x Nous parlons. | We speak.
+x Vous parlez. | You speak.
+x Ils parlent. | They speak.
+W aimer | to like, to love | V | aime=like,aimes=like,aimons=like,aimez=like,aiment=like
+t nous aimons | we like
+t vous aimez | you like
+t ils aiment, elles aiment | they like
+W regarder | to watch, to look at | V | regarde=watch,regardes=watch,regardons=watch,regardez=watch,regardent=watch
+W écouter | to listen to | V | écoute=listen to,écoutes=listen to,écoutons=listen to,écoutez=listen to,écoutent=listen to
+W manger | to eat | V | mange=eat,manges=eat,mangeons=eat,mangez=eat,mangent=eat
+W le café | coffee | N | café
+W la musique | music | N | musique
+W un film | a film | N | film,films
+W beaucoup | a lot | O | beaucoup
+A parler | parlons,parlez,parlent
+A habiter | habitons,habitez,habitent
+A travailler | travaillons,travaillez,travaillent
+A étudier | étudions,étudiez,étudient
+P Nous sommes une famille et nous aimons la musique. | We are a family and we like music.
+P Mon frère et ma sœur regardent des films. | My brother and my sister watch films.
+P Mon père écoute la musique et ma mère travaille. | My father listens to music and my mother works.
+P Ils aiment beaucoup le café. | They like coffee a lot.
+P Nous mangeons ensemble. | We eat together.
+C Nous ___ le café. | aimons | aimez | aiment
+C Vous ___ un film. | regardez | regardons | regardes
+C Ils ___ la musique. | écoutent | écoutes | écoutez
+B Nous {mangeons} ici. | We eat here.
+B Elles {aiment} les chats. | They like cats.
+B Vous {écoutez} la musique. | You are listening to music.
+E Ils regardent un film ensemble. | They watch a film together. | They are watching a film together.
+E Nous travaillons beaucoup. | We work a lot.
+E Vous parlez français ? | Do you speak French?
+F We watch a film. | Nous regardons un film.
+F They like dogs. (masculine) | Ils aiment les chiens.
+F Do you like coffee? (formal) | Vous aimez le café ?
+
+L negation | Not: ne ... pas
+G Negation | Put ne before the verb and pas after it. Before a vowel, ne becomes n'.
+x Je ne parle pas anglais. | I do not speak English.
+x Elle n'habite pas ici. | She does not live here.
+W ne | not (with pas) | O | ne,n'
+W pas | not | O | pas
+W jouer | to play | V | joue=play,joues=play,jouons=play,jouez=play,jouent=play
+W chercher | to look for | V | cherche=look for,cherches=look for,cherchons=look for,cherchez=look for,cherchent=look for
+W trouver | to find | V | trouve=find,trouves=find,trouvons=find,trouvez=find,trouvent=find
+W le soir | the evening, in the evening | N | soir
+W le matin | the morning, in the morning | N | matin
+W non | no | O | non
+W avec | with | O | avec
+P Le matin, je ne joue pas. | In the morning, I do not play.
+P Je travaille beaucoup. | I work a lot.
+P Le soir, nous jouons avec le chien. | In the evening, we play with the dog.
+P Mon frère cherche le chat. | My brother looks for the cat.
+P Il ne trouve pas le chat. | He does not find the cat.
+P Le chat est sous mon lit ? Non ! | Is the cat under my bed? No!
+C Je ne parle ___. | pas | non | ne
+C "She does not like" is | elle n'aime pas | elle ne aime pas | elle pas aime
+C Ils ___ travaillent pas. | ne | n' | pas
+B Je {ne} trouve pas la clé. | I cannot find the key.
+B Nous ne regardons {pas} le film. | We are not watching the film.
+B Il {n'}écoute pas. | He is not listening.
+E Tu ne manges pas beaucoup. | You do not eat a lot.
+E Non, je ne suis pas fatigué. | No, I am not tired.
+E Vous ne cherchez pas le chien. | You are not looking for the dog.
+F I do not like coffee. | Je n'aime pas le café.
+F She is not here. | Elle n'est pas ici.
+F We do not play in the morning. | Nous ne jouons pas le matin.
+
+L questions | Asking questions
+G Est-ce que | Put est-ce que in front of a sentence to make it a question.
+x Est-ce que tu parles anglais ? | Do you speak English?
+G Question words | Put the question word first, then est-ce que.
+x Où est-ce que tu habites ? | Where do you live?
+W où | where | O | où
+W quand | when | O | quand
+W pourquoi | why | O | pourquoi
+W parce que | because | O | parce,que,qu'
+W comment | how | O | comment
+W quel | which, what | O | quel,quelle
+W arriver | to arrive | V | arrive=arrive,arrives=arrive,arrivons=arrive,arrivez=arrive,arrivent=arrive
+W demander | to ask | V | demande=ask,demandes=ask,demandons=ask,demandez=ask,demandent=ask
+W ou | or | O | ou
+W vrai | true | A | vrai,vraie
+W faux | false | A | faux,fausse
+P Quand est-ce que Paul arrive ? | When does Paul arrive?
+P Il arrive le soir. | He arrives in the evening.
+P Pourquoi ? Parce qu'il travaille le matin. | Why? Because he works in the morning.
+P Comment est-ce qu'il est ? | What is he like?
+P Marie demande : quelle est la maison de Paul ? | Marie asks: which is Paul's house?
+P Où est la maison ? | Where is the house?
+P C'est vrai ou c'est faux ? | Is it true or false?
+Q When does Paul arrive? | In the evening | In the morning | Never | Now
+Q Why? | Because he works in the morning | Because he is tired | Because he likes the evening | Because he lives far away
+Q What does Marie ask about? | Paul's house | Paul's job | Paul's dog | The time
+C ___ est-ce que tu habites ? (where) | Où | Quand | Comment
+C ___ travaillez-vous pas ? | Pourquoi ne | Quand ne | Où ne
+C "Because" is | parce que | pourquoi | quand
+B {Est-ce} que tu aimes la musique ? | Do you like music?
+B {Quand} est-ce que vous arrivez ? | When do you arrive?
+B {Pourquoi} est-ce que tu ne manges pas ? | Why are you not eating?
+E Où est-ce que vous travaillez ? | Where do you work?
+E Comment est-ce que tu trouves le film ? | How do you like the film? | What do you think of the film?
+E Parce que nous sommes fatigués. | Because we are tired.
+F Where do they live? (masculine) | Où est-ce qu'ils habitent ?
+F Why do you study French? (informal) | Pourquoi est-ce que tu étudies le français ?
+F Do you speak English? (formal) | Est-ce que vous parlez anglais ?
+
+L journee-lina | Reading: Lina's day
+R Je suis étudiante et j'habite à Karachi. | I am a student and I live in Karachi.
+R Le matin, j'étudie l'informatique. | In the morning, I study computer science.
+R J'aime beaucoup le café, mais je ne mange pas le matin. | I like coffee a lot, but I do not eat in the morning.
+R Le soir, je regarde un film ou j'écoute la musique. | In the evening, I watch a film or I listen to music.
+R Mon frère joue avec le chien. | My brother plays with the dog.
+R Pourquoi est-ce que je ne joue pas ? Parce que je suis fatiguée ! | Why don't I play? Because I am tired!
+Q What does Lina study? | Computer science | French | Music | Films
+Q What does she not do in the morning? | Eat | Drink coffee | Study | Speak
+Q Who plays with the dog? | Her brother | Lina | Her sister | Her father
+Q Why doesn't Lina play? | She is tired | She does not like dogs | She is studying | She is eating
+S Write five sentences about your day, with at least one "ne ... pas". | 5

@@ -1,0 +1,243 @@
+U To be
+
+L je-tu | I am, you are
+G Être: to be | Être means "to be". Its form changes with the subject. Je is "I". Tu is the informal "you".
+x Je suis content. | I am happy.
+x Tu es prêt. | You are ready.
+G Professions take no article | French does not use "a" before a profession.
+x Je suis étudiant. | I am a student.
+W je | I | P | je
+W tu | you (informal) | P | tu
+W être | to be | V | suis=am,es=are
+t je suis | I am
+t tu es | you are
+W étudiant | student | N | étudiant
+W content | happy | A | content
+W fatigué | tired | A | fatigué
+W prêt | ready | A | prêt
+W et | and | O | et
+W oui | yes | O | oui
+W bonjour | hello | O | bonjour
+--
+P Bonjour, Marc ! | Hello, Marc!
+P Je suis Paul et je suis étudiant. | I am Paul and I am a student.
+P Tu es étudiant et je suis étudiant. | You are a student and I am a student.
+--
+P Oui, je suis fatigué, et oui, tu es fatigué ! | Yes, I am tired, and yes, you are tired!
+P Tu es prêt, Marc ? | Are you ready, Marc?
+P Je suis prêt. | I am ready.
+P Je suis prêt et content ! | I am ready and happy!
+Q Who is speaking? | Paul | Marc | Marie | Lina
+Q What is Paul? | A student | A teacher | A friend of Marie | A computer
+Q Which is true about Marc? | He is tired | He is small | He is a teacher | He is tall
+C "I am" is | je suis | tu es | je es | tu suis
+C "Tu es" means | you are | I am | he is | you have
+C Which one means "tired"? | fatigué | content | prêt | étudiant
+C Which one means "and"? | et | oui | bonjour | es
+B Bonjour, je {suis} fatigué. | Hello, I am tired.
+B Tu {es} content et prêt. | You are happy and ready.
+B {Tu} es prêt et content. | You are ready and happy.
+B {Je} suis étudiant et content. | I am a student and happy.
+E Tu es étudiant et content. | You are a student and happy. | You are a student and you are happy.
+E Oui, tu es prêt. | Yes, you are ready.
+E Je suis fatigué et content. | I am tired and happy. | I am tired and I am happy.
+F Hello, are you a student? (informal) | Bonjour, tu es étudiant ? | Bonjour, tu es étudiante ?
+F Hello, I am ready. | Bonjour, je suis prêt. | Bonjour, je suis prête.
+F You are happy and tired. (informal) | Tu es content et fatigué. | Tu es contente et fatiguée.
+
+L il-elle | He and she
+G Il est, elle est | Il is "he" and elle is "she". Both take est.
+x Il est calme. | He is calm.
+x Elle est calme. | She is calm.
+G Masculine and feminine | Adjectives usually add -e in the feminine. This makes the final consonant audible: content, contente. Adjectives already ending in -e do not change.
+x Il est content. | He is happy.
+x Elle est contente. | She is happy.
+x Elle est étudiante. | She is a student.
+W il | he | P | il
+W elle | she | P | elle
+W grand | big, tall | A | grand,grande
+W petit | small | A | petit,petite
+W intelligent | intelligent | A | intelligent,intelligente
+W calme | calm | A | calme
+W aussi | also | O | aussi
+W mais | but | O | mais
+A être | est
+t il est | he is
+t elle est | she is
+A étudiant | étudiante
+A content | contente
+A fatigué | fatiguée
+A prêt | prête
+--
+P Je suis Marie. | I am Marie.
+P Je suis étudiante, et Paul est étudiant aussi. | I am a student, and Paul is a student too.
+P Il est grand, mais je suis petite. | He is tall, but I am small.
+P Paul est calme et il est intelligent. | Paul is calm and he is intelligent.
+--
+P Lina est aussi étudiante. | Lina is a student too.
+P Elle est petite et calme. | She is small and calm.
+P Elle est intelligente, mais elle est fatiguée. | She is intelligent, but she is tired.
+P Marc est grand aussi, mais il est content ! | Marc is tall too, but he is happy!
+Q Who is telling this? | Marie | Paul | Lina | Marc
+Q Who are the two small people? | Marie and Lina | Paul and Marc | Marie and Paul | Lina and Marc
+Q Who is tired? | Lina | Marie | Paul | Marc
+C Elle est ___ (happy) | contente | content
+C "He is" is | il est | elle est | tu es | je suis
+C A woman says "I am a student": | Je suis étudiante. | Je suis étudiant. | Elle est étudiante. | Tu es étudiante.
+C Which word is the same for a man and a woman? | calme | grand | petit | content
+B Lina {est} contente. | Lina is happy.
+B Paul est calme et {petit}. | Paul is calm and small.
+B {Elle} est fatiguée, mais contente. | She is tired but happy.
+B Tu es grand, {mais} Paul est petit. | You are tall, but Paul is small.
+E Elle est petite et intelligente. | She is small and intelligent.
+E Tu es calme, mais je suis fatigué. | You are calm, but I am tired.
+E Il est aussi prêt. | He is also ready. | He is ready too. | He is ready also.
+F Marie is tall but tired. | Marie est grande, mais fatiguée. | Marie est grande mais fatiguée.
+F He is intelligent and happy. | Il est intelligent et content.
+F I am also calm. | Je suis aussi calme. | Je suis calme aussi.
+F You are small. (informal, feminine) | Tu es petite.
+
+L un-une | Things: un and une
+G Gender of nouns | Every noun is masculine or feminine. "A" is un for masculine and une for feminine. Learn each noun with its article.
+x un livre | a book
+x une table | a table
+G C'est: it is | Use c'est before un or une. Qu'est-ce que c'est ? means "What is it?". Qui est-ce ? means "Who is it?".
+x Qu'est-ce que c'est ? C'est un ordinateur. | What is it? It is a computer.
+x Qui est-ce ? C'est Marie. | Who is it? It is Marie.
+G Adjective position | Most adjectives go after the noun. Some short common ones, such as grand and petit, go before it. For things, il and elle mean "it".
+x une machine intelligente | an intelligent machine
+x un petit livre | a small book
+W un | a (masculine) | O | un
+W une | a (feminine) | O | une
+W c'est | it is, this is | O | c'est
+W qui | who | P | qui,est-ce,qu'est-ce,que
+W un ami | a friend (feminine: une amie) | N | ami,amie
+W un livre | a book | N | livre
+W un ordinateur | a computer | N | ordinateur
+W une table | a table | N | table
+W une machine | a machine | N | machine
+--
+P Bonjour, je suis Marc. | Hello, I am Marc.
+P Qui est-ce ? | Who is it?
+P C'est Paul, un ami. | It is Paul, a friend.
+P Qu'est-ce que c'est ? | What is it?
+P C'est un livre. | It is a book.
+P Il est petit. | It is small.
+--
+P C'est une table ? | Is it a table?
+P Oui, c'est une grande table, et c'est un ordinateur. | Yes, it is a big table, and this is a computer.
+P C'est un petit ordinateur, mais c'est une machine intelligente. | It is a small computer, but it is an intelligent machine.
+Q Who is Paul? | A friend | A teacher | Marie's brother | A student of Marie
+Q What is big? | The table | The book | The computer | Paul
+Q What is the computer like? | Small but intelligent | Big and intelligent | Small and calm | Big but calm
+C ___ ordinateur | un | une
+C ___ table | une | un
+C "Qu'est-ce que c'est ?" asks | What is it? | Who is it? | Where is it? | How are you?
+C "This is a friend" (a woman) | C'est une amie. | C'est un ami. | Elle est ami. | C'est un amie.
+B C'est {un} ami. | This is a friend.
+B C'est {une} petite table. | It is a small table.
+B {C'est} une grande machine. | It is a big machine.
+B {Qui} est-ce ? C'est Lina. | Who is it? It is Lina.
+E C'est un grand livre. | It is a big book.
+E Lina est une amie. | Lina is a friend.
+E C'est une machine calme. | It is a calm machine.
+F This is a small computer. | C'est un petit ordinateur.
+F It is a book and a table. | C'est un livre et une table.
+F Who is it? It is a friend. | Qui est-ce ? C'est un ami. | Qui est-ce ? C'est une amie.
+F Paul is also a friend. | Paul est aussi un ami. | Paul est un ami aussi.
+
+L lina | Reading: Lina
+--
+R Bonjour ! Je suis Lina. | Hello! I am Lina.
+R Je suis étudiante. | I am a student.
+R Paul est un ami. | Paul is a friend.
+R Il est grand et calme. | He is tall and calm.
+R Il est aussi étudiant. | He is also a student.
+--
+R C'est un ordinateur. | This is a computer.
+R Il est petit, mais c'est une machine intelligente. | It is small, but it is an intelligent machine.
+R Lina est contente. | Lina is happy.
+Q Who is Lina? | A student | A teacher | A computer | Paul's sister
+Q What is Paul like? | Tall and calm | Small and tired | Small and calm | Tall and tired
+Q What is small? | The computer | Paul | Lina | A book
+Q How does Lina feel? | Happy | Tired | Ready | Sad
+S Write three sentences about yourself. | 3
+
+L nous-vous-ils | We, you and they
+G Plural of être | Nous is "we". Vous is the formal "you", and also the plural "you". Ils is "they" (masculine or mixed). Elles is "they" (feminine).
+x Nous sommes prêts. | We are ready.
+x Vous êtes ici. | You are here.
+x Ils sont calmes. | They are calm.
+x Elles sont calmes. | They are calm.
+G Plural adjectives | Adjectives usually add -s in the plural. The -s is silent.
+x Il est grand. | He is tall.
+x Ils sont grands. | They are tall.
+x Nous sommes amis. | We are friends.
+W nous | we | P | nous
+W vous | you (formal or plural) | P | vous
+W ils | they (masculine or mixed) | P | ils
+W elles | they (feminine) | P | elles
+W très | very | O | très
+W ici | here | O | ici
+W ensemble | together | O | ensemble
+A être | sommes,êtes,sont
+t nous sommes | we are
+t vous êtes | you are
+t ils sont, elles sont | they are
+A étudiant | étudiants,étudiantes
+A content | contents,contentes
+A fatigué | fatigués,fatiguées
+A prêt | prêts,prêtes
+A grand | grands,grandes
+A calme | calmes
+A intelligent | intelligents,intelligentes
+A un ami | amis,amies
+A petit | petits,petites
+--
+P Bonjour ! | Hello!
+P Nous sommes Marc et Paul. | We are Marc and Paul.
+P Nous sommes ici ensemble, et Marie est ici aussi. | We are here together, and Marie is here too.
+P Elle est très contente. | She is very happy.
+--
+P Lina et Marie sont étudiantes. | Lina and Marie are students.
+P Elles sont grandes et très calmes. | They are tall and very calm.
+P Marc et Paul sont amis. | Marc and Paul are friends.
+P Ils sont très intelligents, mais ils sont fatigués. | They are very intelligent, but they are tired.
+P Et vous ? | And you?
+P Vous êtes fatigués aussi ? | Are you tired too?
+Q Who is speaking? | Marc and Paul | Lina and Marie | Paul and Marie | Only Marie
+Q Who is very calm? | Lina and Marie | Marc and Paul | Only Marie | Only Paul
+Q Which is true about Marc and Paul? | They are tired | They are calm | They are tall | They are ready
+C Nous ___ | sommes | êtes | sont | est
+C Formal "you are" | vous êtes | tu es | nous sommes | ils sont
+C Two women: "they are" | elles sont | ils sont | elles est | vous sont
+C Paul et Marie: "they" is | ils | elles
+B Vous {êtes} très calmes. | You are very calm.
+B Nous {sommes} contents. | We are happy.
+B Marie et Lina {sont} prêtes. | Marie and Lina are ready.
+B {Nous} sommes étudiants et amis. | We are students and friends.
+E Elles sont ici ensemble. | They are here together.
+E Ils sont intelligents. | They are intelligent.
+E Vous êtes ici aussi ? | Are you here too? | Are you also here? | Are you here also?
+F We are ready and happy. | Nous sommes prêts et contents. | Nous sommes prêtes et contentes.
+F They are small but intelligent. (feminine) | Elles sont petites, mais intelligentes. | Elles sont petites mais intelligentes.
+F Are you friends? (plural) | Vous êtes amis ? | Vous êtes amies ?
+F They are very tall. (masculine) | Ils sont très grands.
+
+L ensemble | Reading: together
+--
+R Bonjour ! Nous sommes Lina et Paul. | Hello! We are Lina and Paul.
+R Nous sommes étudiants. | We are students.
+R C'est Marie. | This is Marie.
+R C'est aussi une amie. | She is a friend too.
+--
+R Marie et Lina sont très intelligentes. | Marie and Lina are very intelligent.
+R Paul est très fatigué. | Paul is very tired.
+R C'est un grand ordinateur. | This is a big computer.
+R Nous sommes ici ensemble. | We are here together.
+R Nous sommes prêts ! Et vous ? | We are ready! And you?
+Q Who is speaking at the start? | Lina and Paul | Marie and Paul | Lina and Marie | Only Lina
+Q Who is very tired? | Paul | Marie | Lina | Everyone
+Q Who is very intelligent? | Marie and Lina | Paul and Lina | Paul and Marie | Only Paul
+Q What is big? | The computer | The table | The book | Marie
+S Write four sentences about you and your friends. | 4

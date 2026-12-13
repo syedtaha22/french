@@ -1,0 +1,183 @@
+U Les verbes importants
+
+L ir | Les verbes en -ir
+G Regular -ir verbs | Drop -ir and add -is, -is, -it, -issons, -issez, -issent.
+x Je finis. | I finish.
+x Nous finissons. | We are finishing.
+W finir | to finish | V | finir,finis=finish,finit=finishes,finissons=finish,finissez=finish,finissent=finish
+t je finis | I finish
+t tu finis | you finish
+t il finit, elle finit | he finishes, she finishes
+t nous finissons | we finish
+t vous finissez | you finish
+t ils finissent, elles finissent | they finish
+W choisir | to choose | V | choisir,choisis=choose,choisit=chooses,choisissons=choose,choisissez=choose,choisissent=choose
+W réussir | to succeed, to pass | V | réussir,réussis=succeed,réussit=succeeds,réussissons=succeed,réussissez=succeed,réussissent=succeed
+W le travail | work | N | travail
+W un examen | an exam | N | examen,examens
+W tôt | early | O | tôt
+W vite | quickly | O | vite
+W avant | before | O | avant
+P Aujourd'hui, je finis mon travail tôt. | Today, I finish my work early.
+P Marie choisit un livre à la bibliothèque. | Marie is choosing a book at the library.
+P Les étudiants finissent leur examen. | The students are finishing their exam.
+P Ils travaillent beaucoup et ils réussissent. | They work a lot and they succeed.
+--
+P Le soir, nous choisissons vite un film. | In the evening, we quickly choose a film.
+P Je vais finir avant le dîner. | I am going to finish before dinner.
+Q Quand est-ce que je finis mon travail ? | Tôt | Le soir | La nuit | Demain
+Q Qu'est-ce que Marie choisit ? | Un livre | Un film | Un sac | Une voiture
+Q Qui réussit ? | Les étudiants | Marie | Les professeurs | La famille
+C Je ___ mon travail. | finis | finit | finissons
+C Nous ___ un film. | choisissons | choisissez | choisissent
+C Ils ___ à l'examen. | réussissent | réussit | réussis
+B Tu {finis} ton travail ? | Are you finishing your work?
+B Elle {réussit} toujours. | She always succeeds.
+B Vous {choisissez} une table. | You are choosing a table.
+E Nous finissons le cours à dix heures. | We finish the class at ten o'clock. | We finish class at ten o'clock.
+E Je choisis la voiture bleue. | I choose the blue car. | I am choosing the blue car.
+F He finishes early. | Il finit tôt.
+F They choose quickly. (masculine) | Ils choisissent vite.
+K pl | Il finit son exercice. | Ils finissent leur exercice.
+K neg | Je réussis toujours. | Je ne réussis pas toujours.
+
+L re | Les verbes en -re
+G Regular -re verbs | Drop -re and add -s, -s, nothing, -ons, -ez, -ent.
+x J'attends. | I am waiting.
+x Il attend. | He is waiting.
+W attendre | to wait for | V | attendre,attends=wait,attend=waits,attendons=wait,attendez=wait,attendent=wait
+t j'attends | I wait
+t tu attends | you wait
+t il attend, elle attend | he waits, she waits
+t nous attendons | we wait
+t vous attendez | you wait
+t ils attendent, elles attendent | they wait
+W vendre | to sell | V | vendre,vends=sell,vend=sells,vendons=sell,vendez=sell,vendent=sell
+W entendre | to hear | V | entendre,entends=hear,entend=hears,entendons=hear,entendez=hear,entendent=hear
+W répondre | to answer | V | répondre,réponds=answer,répond=answers,répondons=answer,répondez=answer,répondent=answer
+W perdre | to lose | V | perdre,perds=lose,perd=loses,perdons=lose,perdez=lose,perdent=lose
+W le bus | the bus | N | bus
+W le train | the train | N | train
+W une question | a question | N | question,questions
+P J'attends le bus devant la banque. | I am waiting for the bus in front of the bank.
+P Mon voisin attend le train. | My neighbour is waiting for the train.
+P Il vend sa vieille voiture. | He is selling his old car.
+P J'entends une question : « Où est la bibliothèque ? » | I hear a question: "Where is the library?"
+P Je réponds : « Elle est près du parc. » | I answer: "It is near the park."
+--
+P Mon frère perd toujours ses clés. | My brother always loses his keys.
+Q Qu'est-ce que le voisin attend ? | Le train | Le bus | Une question | Le dîner
+Q Qu'est-ce que le voisin vend ? | Sa vieille voiture | Sa maison | Son sac | Ses clés
+Q Qui perd toujours ses clés ? | Le frère | Le voisin | La sœur | Le père
+C Il ___ le bus. | attend | attends | attendent
+C Nous ___ la maison. | vendons | vendez | vendent
+C répondre ___ la question | à | de | du
+B Vous {attendez} vos amis ? | Are you waiting for your friends?
+B Je {perds} souvent mon stylo. | I often lose my pen.
+B Tu {entends} la musique ? | Can you hear the music?
+E Ils attendent le bus ensemble. | They are waiting for the bus together. | They wait for the bus together.
+E Nous répondons aux questions. | We answer the questions. | We are answering the questions.
+F I am selling my books. | Je vends mes livres.
+F She answers quickly. | Elle répond vite.
+K neg | Il entend le chien. | Il n'entend pas le chien.
+K pl | J'attends mon ami. | Nous attendons notre ami.
+
+L prendre | Prendre et mettre
+G Prendre and mettre | Prendre means "to take", and also "to have" food or drink. Mettre means "to put".
+x Je prends le bus. | I take the bus.
+x Tu mets le livre sur la table. | You put the book on the table.
+G Some | Du, de la and de l' mean "some". After a negation they become de or d'.
+x du pain, de l'eau | some bread, some water
+A combien | d'
+W prendre | to take, to have (food) | V | prendre,prends=take,prend=takes,prenons=take,prenez=take,prennent=take
+t je prends | I take
+t tu prends | you take
+t il prend, elle prend | he takes, she takes
+t nous prenons | we take
+t vous prenez | you take
+t ils prennent, elles prennent | they take
+W comprendre | to understand | V | comprendre,comprends=understand,comprend=understands,comprenons=understand,comprenez=understand,comprennent=understand
+W apprendre | to learn | V | apprendre,apprends=learn,apprend=learns,apprenons=learn,apprenez=learn,apprennent=learn
+W mettre | to put | V | mettre,mets=put,met=puts,mettons=put,mettez=put,mettent=put
+W le petit-déjeuner | breakfast | N | petit-déjeuner
+W le pain | bread | N | pain
+W l'eau | water | N | eau
+P Le matin, je prends mon petit-déjeuner à sept heures. | In the morning, I have breakfast at seven o'clock.
+P Je mange du pain et je prends de l'eau. | I eat some bread and have some water.
+P Puis je mets mes livres dans mon sac. | Then I put my books in my bag.
+--
+P À l'université, nous apprenons l'informatique. | At the university, we learn computer science.
+P Parfois, je ne comprends pas le professeur. | Sometimes, I do not understand the teacher.
+W puis | then | O | puis
+Q À quelle heure est le petit-déjeuner ? | À sept heures | À huit heures | À six heures | À dix heures
+Q Où est-ce que je mets mes livres ? | Dans mon sac | Sur la table | Sous le lit | Dans la voiture
+Q Qu'est-ce que nous apprenons ? | L'informatique | Le français | La cuisine | La musique
+C Je mange ___ pain. | du | de la | de l'
+C Je prends ___ eau. | de l' | du | de la
+C Ils ___ le bus. | prennent | prend | prenons
+B Tu {prends} le train ? | Are you taking the train?
+B Vous {comprenez} la question ? | Do you understand the question?
+B Ils {mettent} la table. | They are setting the table.
+E Nous prenons du café le matin. | We have coffee in the morning. | We drink coffee in the morning.
+E J'apprends le français. | I am learning French. | I learn French.
+F I do not understand. | Je ne comprends pas.
+F She eats some bread. | Elle mange du pain.
+K neg | Je prends de l'eau. | Je ne prends pas d'eau.
+K pl | Il prend le bus. | Ils prennent le bus.
+
+L modaux | Vouloir, pouvoir, devoir
+G Three useful verbs | Vouloir means to want, pouvoir to be able to and devoir to have to. An infinitive follows them.
+x Je veux manger. | I want to eat.
+x Il doit travailler. | He has to work.
+G Savoir and venir | Savoir means to know a fact or how to do something. Venir means to come.
+x Je sais où tu habites. | I know where you live.
+W vouloir | to want | V | vouloir,veux=want,veut=wants,voulons=want,voulez=want,veulent=want
+t je veux | I want
+t il veut, elle veut | he wants, she wants
+t nous voulons | we want
+t ils veulent, elles veulent | they want
+W pouvoir | to be able to, can | V | pouvoir,peux=can,peut=can,pouvons=can,pouvez=can,peuvent=can
+W devoir | to have to, must | V | devoir,dois=must,doit=must,devons=must,devez=must,doivent=must
+W savoir | to know (a fact, how to) | V | savoir,sais=know,sait=knows,savons=know,savez=know,savent=know
+W venir | to come | V | venir,viens=come,vient=comes,venons=come,venez=come,viennent=come
+W aider | to help | V | aider,aide=help,aides=help,aidons=help,aidez=help,aident=help
+W maintenant | now | O | maintenant
+W trop | too much, too many | O | trop
+W moi | me | P | moi
+P Je dois étudier parce que j'ai un examen demain. | I have to study because I have an exam tomorrow.
+P Marc veut venir chez moi. | Marc wants to come to my house.
+P Il sait que je ne comprends pas et il veut m'aider. | He knows that I do not understand and he wants to help me.
+P « Est-ce que tu peux venir maintenant ? » | "Can you come now?"
+P « Oui, je peux. Je viens à six heures. » | "Yes, I can. I am coming at six o'clock."
+--
+P Nous ne pouvons pas jouer : nous avons trop de travail. | We cannot play: we have too much work.
+Q Pourquoi est-ce que je dois étudier ? | Parce que j'ai un examen | Parce que je suis fatigué | Parce que Marc veut jouer | Parce que c'est dimanche
+Q Qui veut m'aider ? | Marc | Marie | Mon frère | Le professeur
+Q À quelle heure vient Marc ? | À six heures | À huit heures | À dix heures | Demain
+C Je ___ venir. | peux | peut | pouvez
+C Ils ___ étudier. | doivent | doit | devons
+C Nous ___ manger. | voulons | voulez | veulent
+B Tu {sais} où est la banque ? | Do you know where the bank is?
+B Vous {pouvez} m'aider ? | Can you help me?
+B Elle {vient} avec nous. | She is coming with us.
+E Je veux apprendre l'informatique. | I want to learn computer science.
+E Tu dois finir ton travail maintenant. | You have to finish your work now. | You must finish your work now.
+F I cannot come today. | Je ne peux pas venir aujourd'hui.
+F Can you help me? (informal) | Est-ce que tu peux m'aider ?
+K neg | Nous voulons rester. | Nous ne voulons pas rester.
+K q | Vous pouvez venir demain. | Est-ce que vous pouvez venir demain ?
+
+L journee-marc | Lecture : la journée de Marc
+R Aujourd'hui, Marc a un examen à neuf heures. | Today, Marc has an exam at nine o'clock.
+R Il prend son petit-déjeuner vite et il attend le bus. | He has breakfast quickly and waits for the bus.
+R Le bus ne vient pas ! Marc ne veut pas arriver trop tard. | The bus does not come! Marc does not want to arrive too late.
+R Son voisin peut l'aider : il a une voiture. | His neighbour can help him: he has a car.
+--
+R Marc arrive à l'université avant neuf heures. | Marc arrives at the university before nine o'clock.
+R Il comprend les questions et il finit tôt. | He understands the questions and finishes early.
+R Il sait qu'il va réussir. | He knows that he is going to pass.
+Q À quelle heure est l'examen ? | À neuf heures | À sept heures | À huit heures | À dix heures
+Q Qui peut aider Marc ? | Son voisin | Son frère | Son professeur | Sa mère
+Q Pourquoi est-ce que Marc attend ? | Le bus ne vient pas | Marc est fatigué | Marc perd ses clés | Le train est loin
+Q Est-ce que Marc comprend les questions ? | Oui | Non
+S Écris cinq phrases : qu'est-ce que tu dois faire aujourd'hui ? | 5

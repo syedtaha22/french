@@ -1,0 +1,174 @@
+U Aller et faire
+
+L aller | Aller
+G Aller | Aller means "to go". It is irregular.
+x Je vais à Paris. | I am going to Paris.
+x Ils vont à Lyon. | They are going to Lyon.
+G Au and aux | À + le becomes au, and à + les becomes aux. Chez means "at someone's home".
+x Tu vas au cours. | You are going to class.
+W aller | to go | V | vais=go,vas=go,va=goes,allons=go,allez=go,vont=go
+t je vais | I go
+t tu vas | you go
+t il va, elle va | he goes, she goes
+t nous allons | we go
+t vous allez | you go
+t ils vont, elles vont | they go
+W au | to the, at the | O | au,aux
+W chez | at or to someone's home | O | chez
+W souvent | often | O | souvent
+W une ville | a city | N | ville,villes
+W une bibliothèque | a library | N | bibliothèque,bibliothèques
+W un parc | a park | N | parc,parcs
+W un magasin | a shop | N | magasin,magasins
+P Notre ville est grande et belle. | Our city is big and beautiful.
+P Je vais souvent à la bibliothèque. | I often go to the library.
+P Ma sœur va au parc avec son chien. | My sister goes to the park with her dog.
+P Mes amis vont au magasin. | My friends go to the shop.
+P Le samedi, nous allons chez notre voisin. | On Saturdays, we go to our neighbour's house.
+--
+P Où est-ce que tu vas aujourd'hui ? | Where are you going today?
+Q Où va la sœur ? | Au parc | À la bibliothèque | Au magasin | Chez Marc
+Q Quand est-ce que nous allons chez le voisin ? | Le samedi | Le dimanche | Le lundi | La nuit
+Q Comment est la ville ? | Grande et belle | Petite et vieille | Nouvelle et blanche | Petite et belle
+C Je ___ au parc. | vais | va | vas
+C Ils ___ au magasin. | vont | allons | allez
+C Nous allons ___ parc. | au | à la | aux
+B Nous {allons} à l'université. | We are going to the university.
+B Tu {vas} souvent au parc ? | Do you often go to the park?
+B Elle va {chez} Marie. | She is going to Marie's.
+E Vous allez au magasin aujourd'hui. | You are going to the shop today.
+E Mon père va à Paris le lundi. | My father goes to Paris on Mondays.
+F I go to the library on Saturdays. | Je vais à la bibliothèque le samedi. | Le samedi, je vais à la bibliothèque.
+F They are going to the park. (masculine) | Ils vont au parc.
+K neg | Il va au magasin. | Il ne va pas au magasin.
+K pl | Je vais à la maison. | Nous allons à la maison.
+
+L futur-proche | Le futur proche
+G Going to | Use aller with an infinitive to say what is going to happen.
+x Je vais manger. | I am going to eat.
+x Il va travailler. | He is going to work.
+W cette | this | O | cette,cet
+W demain | tomorrow | O | demain
+W bientôt | soon | O | bientôt
+W plus tard | later | O | plus,tard
+W le week-end | the weekend | N | week-end
+W rester | to stay | V | reste=stay,restes=stay,restons=stay,restez=stay,restent=stay
+W visiter | to visit (a place) | V | visite=visit,visites=visit,visitons=visit,visitez=visit,visitent=visit
+W préparer | to prepare | V | prépare=prepare,prépares=prepare,préparons=prepare,préparez=prepare,préparent=prepare
+W le dîner | dinner | N | dîner
+P Ce week-end, je vais rester à la maison. | This weekend, I am going to stay at home.
+P Ma mère va préparer le dîner plus tard. | My mother is going to make dinner later.
+P Nous allons bientôt manger. | We are going to eat soon.
+P Ce soir, je vais regarder un film. | This evening, I am going to watch a film.
+--
+P Demain, nous allons visiter Paris. | Tomorrow, we are going to visit Paris.
+P Cette nuit, je ne vais pas étudier ! | Tonight, I am not going to study!
+Q Où est-ce que je vais rester ce week-end ? | À la maison | À Paris | Au parc | À l'université
+Q Qui va préparer le dîner ? | La mère | Le père | La sœur | Paul
+Q Qu'est-ce que je vais regarder ? | Un film | Un livre | La voiture | Le chien
+C Je vais ___. | manger | mange | manges
+C Nous ___ visiter la ville. | allons | avons | sommes
+C Tu ___ rester. | vas | va | vais
+B Tu vas {préparer} le dîner. | You are going to make dinner.
+B Ils {vont} rester chez Paul. | They are going to stay at Paul's.
+B À {demain} ! | See you tomorrow!
+E Elle va visiter Lyon demain. | She is going to visit Lyon tomorrow. | Tomorrow she is going to visit Lyon.
+E Nous allons manger plus tard. | We are going to eat later.
+F I am going to stay at home tonight. | Je vais rester à la maison ce soir. | Ce soir, je vais rester à la maison.
+F Are you going to watch the film? (formal) | Est-ce que vous allez regarder le film ?
+K fut | Je travaille demain. | Je vais travailler demain.
+K neg | Il va rester ici. | Il ne va pas rester ici.
+
+L faire | Faire
+G Faire | Faire means "to do" or "to make". It is irregular.
+x Je fais un exercice. | I am doing an exercise.
+x Vous faites le dîner. | You are making dinner.
+G Activities | Faire is used for many activities. Du means "some" before a masculine noun.
+x Il fait du sport. | He does sport.
+W faire | to do, to make | V | fais=do,fait=does,faisons=do,faites=do,font=do
+t je fais | I do
+t tu fais | you do
+t il fait, elle fait | he does, she does
+t nous faisons | we do
+t vous faites | you do
+t ils font, elles font | they do
+W du | some (masculine) | O | du
+W le sport | sport | N | sport
+W la cuisine | cooking | N | cuisine
+W les courses | the shopping | N | courses
+W le ménage | the housework | N | ménage
+W un exercice | an exercise | N | exercice,exercices
+W toujours | always | O | toujours
+W parfois | sometimes | O | parfois
+P Chez nous, mon père fait toujours la cuisine. | At our house, my father always does the cooking.
+P Ma mère fait les courses le samedi. | My mother does the shopping on Saturdays.
+P Le dimanche, nous faisons le ménage. | On Sundays, we do the housework.
+--
+P Je fais souvent du sport au parc. | I often do sport at the park.
+P Parfois, je fais un exercice de français. | Sometimes, I do a French exercise.
+Q Qui fait la cuisine ? | Le père | La mère | Le frère | Paul
+Q Quand est-ce que la mère fait les courses ? | Le samedi | Le dimanche | Le lundi | Le soir
+Q Qu'est-ce que la famille fait le dimanche ? | Le ménage | Les courses | Du sport | La cuisine
+C Vous ___ du sport. | faites | fait | font
+C Ils ___ les courses. | font | faisons | fais
+C Il ___ toujours la cuisine. | fait | fais | font
+B Je {fais} la cuisine ce soir. | I am doing the cooking tonight.
+B Nous {faisons} un exercice. | We are doing an exercise.
+B Tu fais {du} sport ? | Do you do sport?
+E Ils font le ménage ensemble. | They do the housework together. | They are doing the housework together.
+E Mon frère fait parfois la cuisine. | My brother sometimes does the cooking. | My brother sometimes cooks.
+F We do the shopping on Saturdays. | Nous faisons les courses le samedi. | Le samedi, nous faisons les courses.
+F He always does sport. | Il fait toujours du sport.
+K neg | Vous faites la cuisine. | Vous ne faites pas la cuisine.
+K rep | Qui fait le dîner ? (Marc) | Marc fait le dîner.
+
+L prepositions | Où est-ce ?
+G Places | Devant means in front of, derrière behind and entre between.
+x devant la porte | in front of the door
+G With de | Près de means near, loin de far from and à côté de next to. De + le becomes du.
+x à côté du parc | next to the park
+W devant | in front of | O | devant
+W derrière | behind | O | derrière
+W entre | between | O | entre
+W près | near | O | près
+W loin | far | O | loin
+W à côté | next to | O | côté
+W une rue | a street | N | rue,rues
+W une banque | a bank | N | banque,banques
+P Ma maison est dans une petite rue. | My house is in a small street.
+P Devant la maison, il y a une voiture rouge. | In front of the house, there is a red car.
+P Derrière la maison, il y a un parc. | Behind the house, there is a park.
+P La banque est à côté du magasin. | The bank is next to the shop.
+P La bibliothèque est entre la banque et le parc. | The library is between the bank and the park.
+--
+P J'habite près de l'université, mais loin du magasin. | I live near the university, but far from the shop.
+Q Où est la voiture ? | Devant la maison | Derrière la maison | Dans le parc | Près de la banque
+Q Qu'est-ce qu'il y a derrière la maison ? | Un parc | Une banque | Un magasin | Une voiture
+Q Où est la banque ? | À côté du magasin | Devant la maison | Loin du parc | Derrière l'université
+C à côté ___ parc | du | de le | au
+C ___ la maison, il y a un parc. | Derrière | Entre | De
+C loin ___ la ville | de | à | du
+B Le chat est {devant} la porte. | The cat is in front of the door.
+B La banque est {près} de notre rue. | The bank is near our street.
+B La table est {entre} les chaises. | The table is between the chairs.
+E Le magasin est loin de la maison. | The shop is far from the house.
+E Il y a un chien derrière la voiture. | There is a dog behind the car.
+F The library is next to the bank. | La bibliothèque est à côté de la banque.
+F The cat is between the two bags. | Le chat est entre les deux sacs.
+K neg | La banque est loin. | La banque n'est pas loin.
+K q | Tu habites près du parc. | Est-ce que tu habites près du parc ?
+
+L weekend-marie | Lecture : le week-end de Marie
+R Je m'appelle Marie et j'habite dans une petite ville. | My name is Marie and I live in a small city.
+R Ma maison est près du parc et loin de l'université. | My house is near the park and far from the university.
+R Le samedi matin, je fais les courses avec ma mère. | On Saturday mornings, I do the shopping with my mother.
+R Nous allons au magasin à côté de la banque. | We go to the shop next to the bank.
+--
+R Le soir, mon père fait la cuisine et nous mangeons ensemble. | In the evening, my father cooks and we eat together.
+R Demain, c'est dimanche : je vais aller chez mon amie Lina. | Tomorrow is Sunday: I am going to go to my friend Lina's.
+R Nous allons faire du sport et regarder un film. | We are going to do sport and watch a film.
+Q Où est la maison de Marie ? | Près du parc | Près de l'université | À côté de la banque | Loin de la ville
+Q Qui fait la cuisine ? | Le père | La mère | Marie | Lina
+Q Avec qui est-ce que Marie fait les courses ? | Avec sa mère | Avec son père | Avec Lina | Avec son frère
+Q Où va Marie demain ? | Chez Lina | Au magasin | À l'université | Chez Marc
+S Écris cinq phrases : qu'est-ce que tu vas faire ce week-end ? | 5

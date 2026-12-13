@@ -1,0 +1,165 @@
+U L'imparfait
+
+L imp-formation | L'imparfait
+G La formation | L'imparfait décrit le passé. On prend le verbe avec nous, sans -ons, et on ajoute -ais, -ais, -ait, -ions, -iez, -aient. | The imperfect describes the past. Take the nous form, drop -ons and add -ais, -ais, -ait, -ions, -iez, -aient.
+x J'habitais à Lyon. | I used to live in Lyon.
+G Être | Le verbe être est irrégulier : j'étais. | Être is irregular: j'étais (I was).
+x J'étais petit. | I was small.
+W un enfant | a child | N | enfant,enfants
+W une école | a school | N | école,écoles
+W un jardin | a garden | N | jardin,jardins
+W un village | a village | N | village,villages
+W chaque | each, every | O | chaque
+W autrefois | in the past | O | autrefois
+A être | étais,était,étions,étiez,étaient
+t j'étais | I was
+A avoir | avais,avait,avions,aviez,avaient
+t j'avais | I had
+A habiter | habitais,habitait,habitions,habitiez,habitaient
+A aller | allais,allait,allions,alliez,allaient
+A jouer | jouais,jouait,jouions,jouiez,jouaient
+A aimer | aimais,aimait,aimions,aimiez,aimaient
+P Autrefois, j'habitais dans un petit village. | In the past, I lived in a small village.
+P J'étais un enfant très calme. | I was a very quiet child.
+P Nous avions une maison avec un grand jardin. | We had a house with a big garden.
+--
+P Chaque matin, j'allais à l'école avec ma sœur. | Every morning, I went to school with my sister.
+P Les enfants jouaient dans le jardin et ils aimaient beaucoup le village. | The children played in the garden and they loved the village.
+Q Où est-ce que j'habitais ? | Dans un village | Dans une ville | À Paris | Près de la plage
+Q Comment était l'enfant ? | Très calme | Très grand | Très fatigué | Très vieux
+Q Où est-ce que les enfants jouaient ? | Dans le jardin | À l'école | Dans la rue | Au parc
+C J'___ petit. | étais | était | étaient
+C Nous ___ un chien. | avions | aviez | avaient
+C Elle ___ à l'école. | allait | allais | allaient
+B Tu {étais} un enfant calme. | You were a quiet child.
+B Ils {habitaient} près de l'école. | They lived near the school.
+B Vous {aviez} un jardin ? | Did you have a garden?
+F We were students. | Nous étions étudiants. | Nous étions étudiantes.
+F She had a dog. | Elle avait un chien.
+K imp | J'habite à la maison. | J'habitais à la maison.
+K imp | Ils sont fatigués. | Ils étaient fatigués.
+K imp | Nous allons à l'école. | Nous allions à l'école.
+
+L imp-habitudes | Les habitudes
+G Les habitudes | On utilise l'imparfait pour les actions qu'on faisait souvent. | Use the imperfect for things you used to do often.
+x Je faisais du sport le samedi. | I used to do sport on Saturdays.
+W d'habitude | usually | O | habitude
+W l'été | summer | N | été
+W l'hiver | winter | N | hiver
+W les vacances | the holidays | N | vacances
+W les grands-parents | the grandparents | N | grands-parents
+W une histoire | a story | N | histoire,histoires
+W nager | to swim | V | nage=swim,nageais=swam,nageait=swam,nagions=swam,nageaient=swam
+W raconter | to tell | V | raconte=tell,racontais=told,racontait=told,racontaient=told
+A faire | faisais,faisait,faisions,faisiez,faisaient
+A prendre | prenais,prenait,prenions,preniez,prenaient
+A manger | mangeais,mangeait,mangions,mangeaient
+A rester | restais,restait,restions,restaient
+A regarder | regardais,regardait,regardions,regardaient
+P D'habitude, l'été, j'allais chez mes grands-parents. | Usually, in summer, I went to my grandparents'.
+P Ils habitaient près de la plage. | They lived near the beach.
+P Pour les vacances, je nageais chaque matin. | For the holidays, I swam every morning.
+P Le soir, mes grands-parents racontaient une histoire. | In the evening, my grandparents told a story.
+--
+P L'hiver, nous restions à la maison et nous regardions des films. | In winter, we stayed at home and watched films.
+Q Où est-ce que j'allais l'été ? | Chez mes grands-parents | À l'école | À Paris | Au parc
+Q Qui racontait une histoire ? | Les grands-parents | La mère | Le professeur | Les enfants
+Q Quand est-ce que nous restions à la maison ? | L'hiver | L'été | Le matin | Le soir
+C D'habitude, je ___ du sport. | faisais | faisait | faisaient
+C Ils ___ chaque matin. | nageaient | nageait | nagions
+C Nous ___ du pain. | mangions | mangeaient | mangeais
+B L'été, nous {allions} dans un petit village. | In summer, we used to go to a small village.
+B Tu {prenais} le bus ? | Did you use to take the bus?
+B Il {racontait} des histoires. | He used to tell stories.
+F I used to swim in summer. | Je nageais l'été. | L'été, je nageais.
+F They used to eat together. (masculine) | Ils mangeaient ensemble.
+K imp | Je fais les courses. | Je faisais les courses.
+K imp | Elle prend le train. | Elle prenait le train.
+K imp | Nous mangeons au jardin. | Nous mangions au jardin.
+
+L imp-description | Décrire le passé
+G Les descriptions | L'imparfait décrit le temps qu'il faisait et les sentiments. | The imperfect describes the weather and feelings.
+x Il faisait beau. | The weather was nice.
+x J'avais peur. | I was afraid.
+W le temps | the weather, time | N | temps
+W le soleil | the sun | N | soleil
+W la pluie | the rain | N | pluie
+W pleuvoir | to rain | V | pleut=rains,pleuvait=was raining,plu=rained
+W froid | cold | A | froid,froide
+W chaud | hot, warm | A | chaud,chaude
+W la peur | fear (avoir peur: to be afraid) | N | peur
+W triste | sad | A | triste,tristes
+A c'est | c'
+A pouvoir | pouvais,pouvait,pouvions,pouvaient
+P C'était un dimanche d'hiver. | It was a winter Sunday.
+P Il faisait froid et il pleuvait. | It was cold and it was raining.
+P Le matin, il n'y avait pas de soleil. | In the morning, there was no sun.
+P J'étais triste parce que je ne pouvais pas sortir. | I was sad because I could not go out.
+P Mon chien avait peur de la pluie. | My dog was afraid of the rain.
+--
+P Le soir, il faisait chaud dans la maison et j'aimais ce temps. | In the evening, it was warm in the house and I liked this weather.
+Q Comment était le temps le matin ? | Il faisait froid | Il faisait chaud | Il y avait du soleil
+Q Pourquoi est-ce que j'étais triste ? | Parce que je ne pouvais pas sortir | Parce que le chien était triste | Parce que c'était lundi
+Q Qui avait peur ? | Le chien | La sœur | Le chat | La mère
+C Il ___ chaud. | faisait | était | avait
+C J'___ peur. | avais | étais | faisais
+C Hier, il ___ beaucoup. | pleuvait | pleuvoir | pluie
+B C'{était} un beau voyage. | It was a lovely trip.
+B Il {pleuvait} chaque soir. | It rained every evening.
+B Elle {avait} peur. | She was afraid.
+F It was cold. | Il faisait froid.
+F She was sad. | Elle était triste.
+K imp | Il fait beau. | Il faisait beau.
+K imp | Nous sommes tristes. | Nous étions tristes.
+K imp | Il y a du soleil. | Il y avait du soleil.
+
+L imp-pc | Imparfait ou passé composé ?
+G Deux passés | L'imparfait décrit la situation. Le passé composé raconte une action qui arrive. | The imperfect sets the scene. The passé composé tells what happens.
+x Je mangeais quand il est arrivé. | I was eating when he arrived.
+W soudain | suddenly | O | soudain
+W pendant que | while | O | pendant
+W appeler | to call | V | appelé=called,appelait=was calling
+W ouvrir | to open | V | ouvre=open,ouvert=opened,ouvrait=was opening
+W entrer | to come in | V | entre,entré=came in,entrée=came in
+W commencer | to begin | V | commence=begin,commencé=began
+W dormir | to sleep | V | dors=sleep,dort=sleeps,dormais=was sleeping,dormait=was sleeping,dormi=slept
+W un bruit | a noise | N | bruit,bruits
+A parler | parlais,parlait,parlions,parlaient
+A travailler | travaillais,travaillait
+A entendre | entendu
+P Je dormais quand mon ami m'a appelé. | I was sleeping when my friend called me.
+P Pendant que nous parlions, j'ai entendu un bruit. | While we were talking, I heard a noise.
+P J'ai ouvert la porte. | I opened the door.
+P Soudain, un chat est entré dans ma chambre. | Suddenly, a cat came into my room.
+--
+P Il pleuvait et le chat avait froid. | It was raining and the cat was cold.
+P Il a commencé à dormir sur mon lit. | He began to sleep on my bed.
+Q Qu'est-ce que je faisais quand mon ami a appelé ? | Je dormais | Je mangeais | Je travaillais | Je nageais
+Q Qui est entré dans la chambre ? | Un chat | Un chien | Un ami | La mère
+Q Comment était le chat ? | Il avait froid | Il avait faim | Il était triste
+C Je ___ quand il est arrivé. | dormais | dormi | dormir
+C Soudain, il ___ entré. | est | a | avait
+C Pendant que je ___, il a appelé. | travaillais | travaillé | travaille
+B Il {dormait} quand je suis rentré. | He was sleeping when I got home.
+B Soudain, elle a {ouvert} la fenêtre. | Suddenly, she opened the window.
+B Le cours a {commencé} à huit heures. | The class began at eight o'clock.
+F I was eating when you called. (informal) | Je mangeais quand tu as appelé.
+F Suddenly, he heard a noise. | Soudain, il a entendu un bruit.
+K imp | Il dort beaucoup. | Il dormait beaucoup.
+K pc | Elle ouvre la porte. | Elle a ouvert la porte.
+K pc | Le film commence. | Le film a commencé.
+
+L enfance | Lecture : mon enfance
+R Quand j'étais un enfant, j'habitais dans un village près de Karachi. | When I was a child, I lived in a village near Karachi.
+R Ma mère travaillait à l'école du village. | My mother worked at the village school.
+R D'habitude, je jouais dans la rue avec mes voisins. | Usually, I played in the street with my neighbours.
+R Un dimanche, mon père a acheté un vieux livre sur l'informatique. | One Sunday, my father bought an old book about computer science.
+--
+R Il pleuvait, et je suis resté à la maison pour lire. | It was raining, and I stayed at home to read.
+R J'ai commencé à aimer l'informatique. | I began to love computer science.
+R Maintenant, j'étudie à l'université et je lis encore ce livre. | Now I study at the university and I still read that book.
+Q Où est-ce que l'enfant habitait ? | Dans un village près de Karachi | À Paris | Dans une grande ville | Près de la plage
+Q Où travaillait sa mère ? | À l'école | À la banque | Au magasin | À la bibliothèque
+Q Qu'est-ce que son père a acheté ? | Un vieux livre | Un ordinateur | Une voiture | Un chien
+Q Pourquoi est-ce que l'enfant est resté à la maison ? | Il pleuvait | Il faisait chaud | Il avait peur | Il dormait
+S Écris cinq phrases : comment était ton enfance ? | 5

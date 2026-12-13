@@ -1,0 +1,177 @@
+U Le subjonctif
+
+L il-faut | Il faut que
+G Le subjonctif | Après « il faut que », le verbe est au subjonctif. Pour les verbes en -er : que je parle, que nous parlions. | After "il faut que" (it is necessary that) the verb is in the subjunctive. For -er verbs: que je parle, que nous parlions.
+x Il faut que tu travailles. | You have to work.
+G Être et avoir | Être : que je sois. Avoir : que j'aie. Faire : que je fasse. | Être: que je sois. Avoir: que j'aie. Faire: que je fasse.
+x Il faut que je sois là. | I have to be there.
+W falloir | to be necessary | V | faut=is necessary
+W le code | code | N | code
+W une erreur | a mistake | N | erreur,erreurs
+W tester | to test | V | teste=test,testes=test,testions=test
+W corriger | to correct | V | corrige=correct,corriges=correct,corrigions=correct
+W nécessaire | necessary | A | nécessaire
+W là | there | O | là
+A être | sois,soit,soyons,soyez,soient
+t que je sois | that I be
+A avoir | aie,aies,ait,ayons,ayez,aient
+t que j'aie | that I have
+A faire | fasse,fasses,fassions,fassiez,fassent
+t que je fasse | that I do
+A finir | finisse,finisses,finissions
+A travailler | travailles
+A aller | aille,ailles
+P Il y a une erreur dans mon code. | There is a mistake in my code.
+P Il faut que je la trouve. | I have to find it.
+P D'abord, il faut que je teste le programme. | First, I have to test the program.
+P Ensuite, il faut que je corrige l'erreur. | Next, I have to correct the mistake.
+--
+P Il est nécessaire que tu sois là pour m'aider. | It is necessary that you be there to help me.
+A dormir | dorment,dorme
+Q Où est l'erreur ? | Dans le code | Dans le sac | Dans la lettre
+Q Qu'est-ce qu'il faut faire d'abord ? | Tester le programme | Corriger l'erreur | Finir le travail
+Q Qui doit être là ? | Toi | Marc | Le professeur
+C Il faut que tu ___ là. | sois | es | seras
+C Il faut que j'___ du temps. | aie | ai | aurai
+C Il faut que nous ___ le ménage. | fassions | faisons | ferons
+B Il faut que je {fasse} un exercice. | I have to do an exercise.
+B Il faut que tu {corriges} le code. | You have to correct the code.
+B Il faut qu'il {soit} calme. | He has to be calm.
+K subj | Tu finis ton exercice. | Il faut que tu finisses ton exercice.
+K subj | Je vais à l'université. | Il faut que j'aille à l'université.
+K subj | Nous testons le programme. | Il faut que nous testions le programme.
+K subj | Vous êtes là. | Il faut que vous soyez là.
+A tester | testons
+A qui | qu'
+
+L volonte | Vouloir que
+G Volonté et sentiments | Après « je veux que », « je souhaite que » ou « je suis heureux que », on met le subjonctif. | After verbs of wishing or feeling, such as "je veux que" or "je suis heureux que", use the subjunctive.
+x Je veux que tu viennes. | I want you to come.
+x Je suis heureux qu'il soit là. | I am happy that he is here.
+W souhaiter | to wish | V | souhaite=wish,souhaites=wish
+W heureux | happy | A | heureux,heureuse
+W désolé | sorry | A | désolé,désolée
+W surpris | surprised | A | surpris,surprise
+W une équipe | a team | N | équipe
+W un collègue | a colleague | N | collègue,collègues
+W participer | to take part | V | participe=take part,participes=take part,participions=take part
+W une réunion | a meeting | N | réunion,réunions
+A venir | vienne,viennes,veniez
+A pouvoir | puisse,puisses,puissions,puissiez
+P Demain, notre équipe a une réunion. | Tomorrow, our team has a meeting.
+P Mon collègue veut que je participe à la réunion. | My colleague wants me to take part in the meeting.
+P Je souhaite que tu viennes aussi. | I hope you will come too.
+P Marc est désolé qu'il ne puisse pas venir. | Marc is sorry that he cannot come.
+--
+P Je suis surpris qu'il ne soit pas là. | I am surprised that he is not there.
+P Mais je suis heureux que tu sois avec nous. | But I am happy that you are with us.
+Q Quand est la réunion ? | Demain | Aujourd'hui | Lundi
+Q Qui veut que je participe ? | Mon collègue | Mon père | Marc
+Q Pourquoi est-ce que Marc est désolé ? | Il ne peut pas venir | Il est fatigué | Il dort
+C Je veux que tu ___. | viennes | viens | viendras
+C Je suis heureux que vous ___ là. | soyez | êtes | serez
+C Il souhaite que je ___ venir. | puisse | peux | pourrai
+B Je veux que tu {sois} heureuse. | I want you to be happy.
+B Nous souhaitons qu'ils {viennent}. | We hope they come.
+B Elle est désolée que je ne {puisse} pas rester. | She is sorry that I cannot stay.
+K subj | Tu participes à la réunion. | Il faut que tu participes à la réunion.
+K subj | Il vient demain. | Il faut qu'il vienne demain.
+K subj | Vous pouvez aider l'équipe. | Il faut que vous puissiez aider l'équipe.
+A souhaiter | souhaitons
+A venir | viennent
+
+L doute | Le doute et la certitude
+G Doute ou certitude | Après le doute, on met le subjonctif. Après la certitude, on met l'indicatif. | After doubt, use the subjunctive. After certainty, use the indicative.
+x Je doute qu'il vienne. | I doubt he will come.
+x Je suis sûr qu'il vient. | I am sure he is coming.
+W douter | to doubt | V | doute=doubt,doutes=doubt
+W croire | to believe | V | crois=believe,croit=believes,croyons=believe,croyez=believe
+W certain | certain | A | certain,certaine
+W sûr | sure | A | sûr,sûre
+W la vérité | the truth | N | vérité
+P Mon ami croit que les machines peuvent penser. | My friend believes that machines can think.
+P Je doute que ce soit la vérité. | I doubt that this is the truth.
+P Je ne suis pas sûr qu'une machine comprenne les choses. | I am not sure that a machine understands things.
+--
+P Il est certain que les programmes changent notre vie. | It is certain that programs change our lives.
+P Il est possible que nous ne sachions pas tout. | It is possible that we do not know everything.
+W la vie | life | N | vie
+W tout | everything, all | O | tout,tous
+A comprendre | comprenne
+A savoir | sache,sachions
+A une machine | machines
+A changer | changent
+A dormir | dorment
+Q Qu'est-ce que mon ami croit ? | Les machines peuvent penser | Les machines sont vieilles | Les machines dorment
+Q Est-ce que je suis sûr ? | Non | Oui
+Q Qu'est-ce qui change notre vie ? | Les programmes | Les voitures | Les lettres
+C Je doute qu'il ___ là. | soit | est | sera
+C Je suis sûr qu'il ___ là. | est | soit | soyez
+C Il est possible que nous ___. | venions | venons | viendrons
+B Je crois qu'elle {est} heureuse. | I believe she is happy.
+B Je doute que tu {saches} la vérité. | I doubt you know the truth.
+B Il est certain qu'ils {viendront}. | It is certain that they will come.
+K subj | Nous comprenons la leçon. | Il faut que nous comprenions la leçon.
+K subj | Tu sais la vérité. | Il faut que tu saches la vérité.
+K neg | Je suis certain. | Je ne suis pas certain.
+A venir | venions
+A savoir | saches
+A comprendre | comprenions
+
+L pour-que | Pour que et bien que
+G Pour que, bien que | Après « pour que » (le but) et « bien que » (le contraste), on met le subjonctif. | After "pour que" (so that) and "bien que" (although), use the subjunctive.
+x Je t'explique pour que tu comprennes. | I explain so that you understand.
+x Bien qu'il soit fatigué, il travaille. | Although he is tired, he is working.
+W protéger | to protect | V | protège=protect,protèges=protect,protégions=protect
+W partager | to share | V | partage=share,partages=share,partagions=share
+W les données | data | N | données
+W un mot de passe | a password | N | mot,passe
+W la sécurité | security | N | sécurité
+W copier | to copy | V | copie=copy,copies=copy,copier=to copy
+W sauvegarder | to back up, to save | V | sauvegarde=back up,sauvegardes=back up
+A comprendre | comprennes
+P Il faut que tu protèges tes données. | You have to protect your data.
+P Il faut que tu aies un bon mot de passe. | You must have a good password.
+P Ne le partage pas, bien que Marc soit ton ami. | Do not share it, although Marc is your friend.
+--
+P Sauvegarde tes données pour que tu ne les perdes pas. | Back up your data so that you do not lose it.
+P La sécurité est importante parce qu'on peut copier tes données. | Security is important because your data can be copied.
+W on | one, people | P | on
+A perdre | perdes
+A comprendre | comprendras
+A copier | copiez
+A partager | partageons
+Q Qu'est-ce qu'il faut protéger ? | Les données | Les fenêtres | Les clés
+Q Qu'est-ce qu'il ne faut pas partager ? | Le mot de passe | Le café | Le livre
+Q Pourquoi est-ce qu'il faut sauvegarder les données ? | Pour ne pas les perdre | Pour les vendre | Pour les oublier
+C Il travaille bien qu'il ___ fatigué. | soit | est | sera
+C Je parle pour que tu ___. | comprennes | comprends | comprendras
+C On peut ___ les données. | copier | copie | copiez
+B Il faut que nous {protégions} nos données. | We have to protect our data.
+B Bien qu'il {pleuve}, je sors. | Although it is raining, I am going out.
+B Je sauvegarde tout pour que rien ne {soit} perdu. | I back everything up so that nothing is lost.
+K subj | Tu as un mot de passe. | Il faut que tu aies un mot de passe.
+K subj | Nous partageons le travail. | Il faut que nous partagions le travail.
+K neg | Il faut partager ton mot de passe. | Il ne faut pas partager ton mot de passe.
+A pleuvoir | pleuve
+A perdre | perdu
+
+L reunion | Lecture : la réunion
+R Lundi, l'équipe de Lina a une réunion. | On Monday, Lina's team has a meeting.
+R Il y a une erreur dans le code de leur application. | There is a mistake in the code of their app.
+R « Il faut que nous trouvions l'erreur avant demain », dit Lina. | "We have to find the mistake before tomorrow," says Lina.
+R Marc doute que ce soit possible. | Marc doubts that it is possible.
+--
+R Lina répond : « Je veux que tu testes le programme avec moi. » | Lina answers: "I want you to test the program with me."
+R Ils travaillent ensemble et ils corrigent l'erreur le soir. | They work together and correct the mistake in the evening.
+R Lina est heureuse que tout fonctionne. | Lina is happy that everything works.
+A trouver | trouvions
+A corriger | corrigent
+A partir | parte
+A dormir | dorme
+Q Où est l'erreur ? | Dans le code | Dans la lettre | Dans la maison
+Q Qui doute ? | Marc | Lina | Le professeur
+Q Qu'est-ce que Lina veut ? | Que Marc teste le programme | Que Marc parte | Que Marc dorme
+Q Quand est-ce qu'ils corrigent l'erreur ? | Le soir | Le matin | Demain matin
+S Écris cinq phrases avec « il faut que ». | 5
+

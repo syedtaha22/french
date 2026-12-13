@@ -1,0 +1,172 @@
+U Le futur et le conditionnel
+
+L futur | Le futur simple
+G Le futur | Pour le futur simple, on ajoute -ai, -as, -a, -ons, -ez, -ont à l'infinitif. | For the future, add -ai, -as, -a, -ons, -ez, -ont to the infinitive.
+x Je travaillerai demain. | I will work tomorrow.
+x Elle finira bientôt. | She will finish soon.
+W une année | a year | N | année,années
+W prochain | next | A | prochain,prochaine
+W l'avenir | the future | N | avenir
+W gagner | to earn, to win | V | gagne=earn,gagnerai=will earn,gagneras=will earn,gagnera=will earn,gagnerons=will earn
+W changer | to change | V | change=change,changera=will change,changeront=will change
+W un métier | a job, a profession | N | métier,métiers
+W développer | to develop | V | développe=develop,développerai=will develop,développera=will develop,développerons=will develop
+A travailler | travaillerai,travailleras,travaillera,travaillerons,travaillerez,travailleront
+A habiter | habiterai,habitera,habiterons
+A finir | finirai,finiras,finira,finirons,finiront
+A étudier | étudierai,étudieras,étudiera
+A choisir | choisirai,choisiras,choisira
+P L'année prochaine, je finirai à l'université. | Next year, I will finish university.
+P Puis je choisirai un métier. | Then I will choose a job.
+P Je travaillerai dans une grande ville et je gagnerai bien. | I will work in a big city and I will earn well.
+P Je développerai des applications. | I will develop apps.
+--
+P À l'avenir, les ordinateurs changeront beaucoup de choses. | In the future, computers will change many things.
+Q Quand est-ce que je finirai à l'université ? | L'année prochaine | Demain | Dans dix ans
+C Demain, je ___. | travaillerai | travaillais | travaille
+C Il ___ bientôt. | finira | finirai | finiront
+C Nous ___ à Paris. | habiterons | habiterai | habitera
+B L'année {prochaine}, nous finirons. | Next year, we will finish.
+B Tu {choisiras} ton métier. | You will choose your job.
+B Ils {travailleront} ensemble. | They will work together.
+K fut | J'étudie l'informatique. | J'étudierai l'informatique.
+K fut | Elle travaille à Lyon. | Elle travaillera à Lyon.
+K fut | Nous finissons le programme. | Nous finirons le programme.
+K fut | Le métier change. | Le métier changera.
+Q Où est-ce que je travaillerai ? | Dans une grande ville | Dans un village | À la maison
+Q Qu'est-ce que je développerai ? | Des applications | Des maisons | Des voitures
+
+L futur-irreguliers | Le futur irrégulier
+G Les verbes irréguliers | Certains verbes changent au futur : je serai, j'aurai, j'irai, je ferai, je pourrai, je viendrai, je verrai. | Some verbs change in the future: serai (will be), aurai (will have), irai (will go), ferai (will do), pourrai (will be able), viendrai (will come), verrai (will see).
+x Je serai professeur. | I will be a teacher.
+G Si et le futur | Après si, on met le présent. Ensuite, on met le futur. | After si, use the present, then the future.
+x Si je peux, je viendrai. | If I can, I will come.
+W si | if | O | si,s'
+W un pays | a country | N | pays
+W le monde | the world | N | monde
+W voyager | to travel | V | voyage=travel,voyagerai=will travel,voyagerons=will travel,voyagera=will travel
+W vivre | to live | V | vis=live,vit=lives,vivrai=will live,vivra=will live,vivrons=will live
+W peut-être | maybe | O | peut-être
+W les parents | the parents | N | parents
+W la chance | luck (avoir de la chance: to be lucky) | N | chance
+A être | serai,seras,sera,serons,serez,seront
+t je serai | I will be
+A avoir | aurai,auras,aura,aurons,aurez,auront
+t j'aurai | I will have
+A aller | irai,iras,ira,irons,irez,iront
+t j'irai | I will go
+A faire | ferai,feras,fera,ferons,ferez,feront
+t je ferai | I will do
+A pouvoir | pourrai,pourras,pourra,pourrons,pourrez,pourront
+A venir | viendrai,viendras,viendra,viendrons,viendrez,viendront
+A voir | verrai,verras,verra,verrons,verrez,verront
+P Si j'ai de la chance, je voyagerai. | If I am lucky, I will travel.
+P J'irai dans un nouveau pays. | I will go to a new country.
+P Je verrai le monde. | I will see the world.
+P Peut-être que je vivrai à Paris. | Maybe I will live in Paris.
+--
+P Mes parents viendront et nous serons très contents. | My parents will come and we will be very happy.
+Q Qu'est-ce que je ferai si j'ai de la chance ? | Je voyagerai | Je travaillerai | Je resterai
+Q Où est-ce que je vivrai peut-être ? | À Paris | À Lyon | À Karachi
+Q Qui viendra ? | Mes parents | Mes amis | Marc
+C Demain, je ___ à Paris. | serai | étais | suis
+C Nous ___ le temps. | aurons | aurez | auront
+C Si tu veux, tu ___. | viendras | venir | venu
+B Tu {iras} à la plage. | You will go to the beach.
+B Elle {fera} le ménage. | She will do the housework.
+B S'il pleut, nous {resterons} à la maison. | If it rains, we will stay at home.
+A rester | resterai,resteras,restera,resterons
+K fut | Je suis étudiant. | Je serai étudiant.
+K fut | Nous avons une maison. | Nous aurons une maison.
+K fut | Ils vont à la banque. | Ils iront à la banque.
+K fut | Tu peux venir. | Tu pourras venir.
+
+L conditionnel | Le conditionnel
+G Le conditionnel | Le conditionnel est le radical du futur avec -ais, -ais, -ait, -ions, -iez, -aient. | The conditional is the future stem with the imperfect endings.
+x Je voudrais un café. | I would like a coffee.
+x Tu devrais dormir. | You should sleep.
+W s'il vous plaît | please | O | plaît
+W l'argent | money | N | argent
+W un conseil | a piece of advice | N | conseil,conseils
+W préférer | to prefer | V | préfère=prefer,préfères=prefer,préférerais=would prefer,préférerait=would prefer
+W essayer | to try | V | essaie=try,essayer=to try,essaierais=would try,essayé=tried
+W sans | without | O | sans
+W merci | thank you | O | merci
+A vouloir | voudrais,voudrait,voudrions,voudriez,voudraient
+t je voudrais | I would like
+A pouvoir | pourrais,pourrait,pourrions,pourriez,pourraient
+A devoir | devrais,devrait,devrions,devriez,devraient
+A aimer | aimerais,aimerait
+P « Bonjour, je voudrais un café, s'il vous plaît. » | "Hello, I would like a coffee, please."
+P Je préfère le café sans rien. | I prefer coffee with nothing in it.
+P Marc voudrait un conseil. | Marc would like some advice.
+P Il dit : « J'aimerais gagner de l'argent. » | He says: "I would like to earn money."
+P Je lui réponds : « Tu devrais essayer de développer une application. » | I answer him: "You should try to develop an app."
+--
+P « Merci ! Je préférerais travailler avec toi. Tu pourrais m'aider ? » | "Thank you! I would rather work with you. Could you help me?"
+W toi | you (after a preposition) | P | toi
+Q Qui voudrait un conseil ? | Marc | Paul | Lina
+Q Qu'est-ce qu'il aimerait gagner ? | De l'argent | Un cadeau | Du temps
+Q Qu'est-ce qu'il devrait essayer de développer ? | Une application | Une maison | Un métier
+C Je ___ un café. | voudrais | veulent | veut
+C Tu ___ dormir. | devrais | doit | devoir
+C Est-ce que vous ___ m'aider ? | pourriez | pouvons | pouvoir
+B Je {voudrais} du pain, s'il vous plaît. | I would like some bread, please.
+B Nous {pourrions} voyager. | We could travel.
+B Elle {préférerait} rester. | She would rather stay.
+K cond | Je veux voyager. | Je voudrais voyager.
+K cond | Tu dois étudier. | Tu devrais étudier.
+K cond | Vous pouvez venir. | Vous pourriez venir.
+
+L hypotheses | Si et l'imparfait
+G L'hypothèse | Pour imaginer : si et l'imparfait, puis le conditionnel. | To imagine: si plus the imperfect, then the conditional.
+x Si j'avais le temps, je voyagerais. | If I had time, I would travel.
+W riche | rich | A | riche,riches
+W libre | free | A | libre,libres
+W seul | alone | A | seul,seule,seuls
+W possible | possible | A | possible
+W difficile | difficult | A | difficile,difficiles
+W facile | easy | A | facile,faciles
+W important | important | A | important,importante,importantes
+W un problème | a problem | N | problème,problèmes
+A voyager | voyagerais,voyagerait
+A voir | verrait
+A travailler | travaillerais,travaillerait
+A rester | resterait
+A apprendre | apprendrait
+A avoir | aurais,aurait,aurions,auriez,auraient
+A être | serais,serait,serions,seriez,seraient
+A aller | irais,irait,irions
+A faire | ferais,ferait
+P Si j'étais riche, je serais plus libre. | If I were rich, I would be freer.
+P Je ne travaillerais pas seul. | I would not work alone.
+P J'aurais le temps de faire des choses importantes. | I would have time to do important things.
+--
+P Est-ce que c'est possible ? C'est difficile, mais ce n'est pas un problème facile. | Is it possible? It is hard, but it is not an easy problem.
+Q Comment est-ce que je serais si j'étais riche ? | Plus libre | Plus triste | Plus fatigué
+Q Avec qui est-ce que je travaillerais ? | Pas seul | Toujours seul | Avec personne
+Q Est-ce que c'est facile ? | Non | Oui
+C Si j'___ riche, je voyagerais. | étais | serai | suis
+C Si j'avais un chat, je ___ content. | serais | serai | suis
+C Si nous avions le temps, nous ___ au parc. | irions | irons | allons
+B Si j'avais de l'argent, j'{achèterais} une maison. | If I had money, I would buy a house.
+B Ce serait {facile} avec toi. | It would be easy with you.
+B Elle n'est pas {seule}. | She is not alone.
+A acheter | achèterais,achèterait
+K cond | Si j'ai le temps, je viendrai. | Si j'avais le temps, je viendrais.
+K cond | S'il fait beau, nous irons à la plage. | S'il faisait beau, nous irions à la plage.
+A venir | viendrais,viendrait
+
+L reve-marc | Lecture : les rêves de Marc
+R Si Marc avait beaucoup d'argent, il ne resterait pas dans son pays. | If Marc had a lot of money, he would not stay in his country.
+R Il voyagerait dans le monde et il verrait de belles villes. | He would travel the world and see beautiful cities.
+R Mais Marc sait que c'est difficile. | But Marc knows that it is difficult.
+--
+R Il travaille beaucoup et il apprend à développer des applications. | He works a lot and learns to develop apps.
+R L'année prochaine, il aura un bon métier. | Next year, he will have a good job.
+R Peut-être qu'il pourra voyager. | Maybe he will be able to travel.
+Q Qu'est-ce que Marc ferait avec beaucoup d'argent ? | Il voyagerait | Il resterait dans son pays | Il travaillerait
+Q Qu'est-ce qu'il apprend ? | À développer des applications | À faire la cuisine | À nager
+Q Quand est-ce qu'il aura un bon métier ? | L'année prochaine | Demain | Dans dix ans
+Q Est-ce qu'il pourra voyager ? | Peut-être | Non | Il voyage déjà
+S Écris cinq phrases : qu'est-ce que tu ferais si tu étais riche ? | 5

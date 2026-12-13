@@ -1,0 +1,176 @@
+U Articles and avoir
+
+L le-la | The: le, la, les
+G The definite article | "The" is le before a masculine noun and la before a feminine noun. Before a vowel both become l'.
+x le chat, la porte | the cat, the door
+x l'ami | the friend
+G Plural | The plural of le, la and l' is les. The noun usually adds -s, which is silent.
+x les chats | the cats
+W le | the (masculine) | O | le,l'
+W la | the (feminine) | O | la
+W les | the (plural) | O | les
+W un chat | a cat | N | chat,chats
+W un chien | a dog | N | chien,chiens
+W une maison | a house | N | maison,maisons
+W une porte | a door | N | porte,portes
+W une fenêtre | a window | N | fenêtre,fenêtres
+A un ami | amis,amies
+P Ici, c'est la maison. | Here is the house.
+P La porte est grande et les fenêtres sont petites. | The door is big and the windows are small.
+P Le chat est très calme. | The cat is very calm.
+P Le chien est très content. | The dog is very happy.
+P L'ami est ici aussi. | The friend is here too.
+Q What is big? | The door | The windows | The cat | The house
+Q Which animal is very happy? | The dog | The cat | Both | Neither
+Q Who else is there? | A friend | A teacher | Marie | Nobody
+C ___ maison | la | le | les
+C ___ chiens | les | le | la
+C ___ ami | l' | le | la
+B {La} fenêtre est petite. | The window is small.
+B {Les} chats sont fatigués. | The cats are tired.
+B {Le} chien est très grand. | The dog is very big.
+E La maison est très grande. | The house is very big.
+E Les amis sont ensemble. | The friends are together.
+E Le livre est ici. | The book is here.
+F The door is small. | La porte est petite.
+F The dogs are calm. | Les chiens sont calmes.
+F The cat is intelligent. | Le chat est intelligent.
+
+L des-sur | Some things: des
+G Des | Des is the plural of un and une. English often uses no word at all.
+x un sac, des sacs | a bag, some bags
+G Where things are | Sur means "on", sous means "under" and dans means "in".
+x Le chat est sur la table. | The cat is on the table.
+W des | some (plural of un, une) | O | des
+W sur | on | O | sur
+W sous | under | O | sous
+W dans | in | O | dans
+W un sac | a bag | N | sac,sacs
+W un lit | a bed | N | lit,lits
+W une chaise | a chair | N | chaise,chaises
+W une chambre | a bedroom | N | chambre,chambres
+W ce | they, these (with sont) | P | ce
+A un livre | livres
+P C'est une petite chambre. | It is a small bedroom.
+P Le lit est grand. | The bed is big.
+P Le sac est sur la chaise. | The bag is on the chair.
+P Des livres sont dans le sac. | Some books are in the bag.
+P Le chat est sous le lit. | The cat is under the bed.
+P Ce sont des amis, le chat et le chien. | They are friends, the cat and the dog.
+Q Where is the bag? | On the chair | Under the bed | On the bed | In the chair
+Q What is in the bag? | Books | A cat | A dog | A computer
+Q Where is the cat? | Under the bed | On the bed | On the chair | In the bag
+C ___ livres | des | un | une
+C "Under the table" is | sous la table | sur la table | dans la table
+C The plural of "une chaise" is | des chaises | les chaise | des chaise
+B Le livre est {sous} la chaise. | The book is under the chair.
+B Les sacs sont {dans} la chambre. | The bags are in the bedroom.
+B Ce sont {des} chaises. | These are chairs.
+E Le chien est sur le lit. | The dog is on the bed.
+E Ce sont des chiens très intelligents. | They are very intelligent dogs.
+E Des amis sont ici. | Some friends are here. | Friends are here.
+F The books are on the table. | Les livres sont sur la table.
+F The dog is under the chair. | Le chien est sous la chaise.
+F It is a big bag. | C'est un grand sac.
+
+L avoir | Avoir: to have
+G Avoir | Avoir means "to have". Before a vowel, je becomes j'.
+x J'ai un chat. | I have a cat.
+x Tu as un chien. | You have a dog.
+G Avoir for age and feelings | French uses avoir where English uses "be" in a few expressions.
+x J'ai faim. | I am hungry.
+W avoir | to have | V | ai=have,as=have,a=has,avons=have,avez=have,ont=have
+t j'ai | I have
+t tu as | you have
+t il a, elle a | he has, she has
+t nous avons | we have
+t vous avez | you have
+t ils ont, elles ont | they have
+W mon | my (masculine) | O | mon
+W ma | my (feminine) | O | ma
+A je | j'
+W un frère | a brother | N | frère,frères
+W une sœur | a sister | N | sœur,sœurs
+W une famille | a family | N | famille
+W un père | a father | N | père
+W une mère | a mother | N | mère
+W un téléphone | a phone | N | téléphone,téléphones
+W faim | hunger (avoir faim: to be hungry) | N | faim
+A je | j'
+P J'ai une petite famille. | I have a small family.
+P Mon père est grand. | My father is tall.
+P Ma mère est calme. | My mother is calm.
+A le | le
+P Le père a un téléphone. | The father has a phone.
+P La mère a un chat et un chien. | The mother has a cat and a dog.
+P J'ai un frère et une sœur. | I have a brother and a sister.
+P Nous avons une grande maison. | We have a big house.
+P Les chiens ont faim ! | The dogs are hungry!
+Q How is the family? | Small | Big | Tired | Calm
+Q Who has a phone? | The father | The mother | The brother | The sister
+Q Who is hungry? | The dogs | The cat | The mother | The father
+C Tu ___ un frère. | as | a | ai
+C Nous ___ une maison. | avons | avez | ont
+C "I am hungry" is | J'ai faim. | Je suis faim. | J'ai la faim.
+B J'{ai} une sœur. | I have a sister.
+B Ils {ont} un grand lit. | They have a big bed.
+B Vous {avez} des chats ? | Do you have cats?
+E Elle a un frère intelligent. | She has an intelligent brother.
+E Tu as un grand sac. | You have a big bag.
+E Les sœurs ont des livres. | The sisters have books.
+F I have a phone. | J'ai un téléphone.
+F We have a dog. | Nous avons un chien.
+F He has a small family. | Il a une petite famille.
+
+L il-y-a | There is: il y a
+G Il y a | Il y a means "there is" and "there are". It never changes.
+x Il y a un chat. | There is a cat.
+x Il y a des chats. | There are cats.
+G Combien | Combien de means "how many".
+x Combien de chats ? | How many cats?
+W il y a | there is, there are | O | y
+A qui | qu'
+W combien | how many, how much | O | combien,de
+W deux | two | O | deux
+W trois | three | O | trois
+W quatre | four | O | quatre
+W cinq | five | O | cinq
+W une clé | a key | N | clé,clés
+W un stylo | a pen | N | stylo,stylos
+A des | d'
+P Dans le sac, il y a trois livres. | In the bag, there are three books.
+P Il y a aussi deux stylos et une clé. | There are also two pens and a key.
+P Sur la table, il y a quatre téléphones. | On the table, there are four phones.
+P Combien de chaises est-ce qu'il y a ? | How many chairs are there?
+P Il y a cinq chaises. | There are five chairs.
+Q How many books are in the bag? | Three | Two | Four | Five
+Q What else is in the bag? | Pens and a key | A phone | A chair | A cat
+Q How many chairs are there? | Five | Four | Three | Two
+C Il y ___ deux portes. | a | as | ont
+C "Four" is | quatre | cinq | trois
+C "How many dogs?" | Combien de chiens ? | Combien des chiens ? | Combien les chiens ?
+B Il y {a} trois clés sur le lit. | There are three keys on the bed.
+B J'ai {deux} sœurs. | I have two sisters.
+B {Combien} de stylos est-ce que vous avez ? | How many pens do you have?
+E Il y a cinq chats dans la maison. | There are five cats in the house.
+E Nous avons quatre chaises. | We have four chairs.
+E Tu as combien de frères ? | How many brothers do you have?
+F There is a key in the bag. | Il y a une clé dans le sac.
+F I have three brothers. | J'ai trois frères.
+F There are two windows. | Il y a deux fenêtres.
+
+L famille | Reading: my family
+R Bonjour, je suis Lina et j'ai une grande famille. | Hello, I am Lina and I have a big family.
+R J'ai deux frères et trois sœurs. | I have two brothers and three sisters.
+R Mon père et ma mère sont ici. | My father and my mother are here.
+R Nous avons cinq chats et un chien. | We have five cats and a dog.
+R Les chats sont sur les lits et le chien est sous la table. | The cats are on the beds and the dog is under the table.
+--
+R Dans la maison, il y a quatre chambres. | In the house, there are four bedrooms.
+R J'ai une petite chambre et une grande fenêtre. | I have a small bedroom and a big window.
+R Il y a un lit, une chaise et des livres. | There is a bed, a chair and some books.
+Q How many sisters does Lina have? | Three | Two | Four | Five
+Q Where is the dog? | Under the table | On a bed | On a chair | In the bedroom
+Q How many bedrooms are there? | Four | Three | Five | Two
+Q What is Lina's bedroom like? | Small, with a big window | Big, with a small window | Small, with no window | Big, with two beds
+S Write four sentences about your family and your room. | 4

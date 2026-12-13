@@ -1,0 +1,159 @@
+U Les pronoms
+
+L cod | Le, la, les : pronoms directs
+G Pronoms directs | Le, la, l' et les remplacent un nom. Ils vont avant le verbe. | Le, la, l' and les replace a noun. They go before the verb.
+x Je regarde le film. Je le regarde. | I watch the film. I watch it.
+x Tu aimes la musique ? Oui, je l'aime. | Do you like music? Yes, I like it.
+W connaître | to know (a person, a place) | V | connais=know,connaît=knows,connaissons=know,connaissez=know,connaissent=know
+W inviter | to invite | V | invite=invite,invites=invite,invité=invited,invitée=invited
+W garder | to keep | V | garde=keep,gardes=keep,gardé=kept
+W oublier | to forget | V | oublie=forget,oublies=forget,oublié=forgot
+W une réponse | an answer | N | réponse,réponses
+W un numéro | a number | N | numéro
+W une adresse | an address | N | adresse
+W une fête | a party | N | fête,fêtes
+P Samedi, je fais une fête. | On Saturday, I am having a party.
+P Je connais Marc et je vais l'inviter. | I know Marc and I am going to invite him.
+P Son numéro ? Je l'ai dans mon téléphone. | His number? I have it in my phone.
+P Son adresse ? Je ne la connais pas. | His address? I do not know it.
+--
+P Sa réponse arrive vite : je la lis et je la garde. | His answer arrives quickly: I read it and I keep it.
+P Les clés ! Je les oublie toujours. | The keys! I always forget them.
+Q Qui est-ce que je vais inviter ? | Marc | Paul | Lina | Marie
+Q Où est le numéro ? | Dans le téléphone | Dans le sac | Sur la table | Dans un livre
+Q Qu'est-ce que j'oublie toujours ? | Les clés | La réponse | L'adresse | La fête
+C Le film ? Je ___ regarde. | le | la | les
+C La porte ? J'___ ouvre. | le | la | les
+C Les chats ? Je ___ aime. | les | le | leur
+B La clé ? Je {la} cherche. | The key? I am looking for it.
+B Les livres ? Nous {les} vendons. | The books? We are selling them.
+B Paul ? Tu {le} connais ? | Paul? Do you know him?
+F I know him. | Je le connais.
+F You know them. (informal) | Tu les connais.
+K pron | Je lis la lettre. | Je la lis.
+K pron | Il mange le pain. | Il le mange.
+K pron | Nous regardons les films. | Nous les regardons.
+
+L coi | Lui et leur
+G Pronoms indirects | Lui remplace « à » et une personne. Leur remplace « à » et des personnes. | Lui replaces "à" plus one person. Leur replaces "à" plus several people.
+x Je parle à Marc. Je lui parle. | I speak to Marc. I speak to him.
+x Je parle aux enfants. Je leur parle. | I speak to the children. I speak to them.
+W lui | to him, to her | P | lui
+W donner | to give | V | donne=give,donnes=give,donnons=give,donnez=give,donnent=give,donné=gave
+W montrer | to show | V | montre=show,montres=show,montré=showed
+W téléphoner | to phone | V | téléphone=phone,téléphones=phone,téléphoné=phoned
+W offrir | to give as a present | V | offre=give,offres=give,offrons=give,offert=gave
+W expliquer | to explain | V | explique=explain,expliques=explain,expliqué=explained
+W prêter | to lend | V | prête=lend,prêtes=lend,prêté=lent
+W une leçon | a lesson | N | leçon,leçons
+P Lina ne comprend pas la leçon. | Lina does not understand the lesson.
+P Je lui explique la leçon et je lui montre mes exercices. | I explain the lesson to her and show her my exercises.
+P Puis je lui prête mon livre. | Then I lend her my book.
+P Le soir, elle me téléphone. | In the evening, she phones me.
+--
+P Elle veut m'offrir un café. | She wants to get me a coffee.
+P Elle me donne aussi un petit cadeau. | She also gives me a little present.
+Q Qui ne comprend pas la leçon ? | Lina | Marc | Marie | Paul
+Q Qu'est-ce que je lui prête ? | Mon livre | Mon stylo | Mon ordinateur | Mon téléphone
+Q Quand est-ce qu'elle me téléphone ? | Le soir | Le matin | Le dimanche | L'été
+C Marc ? Je ___ téléphone. | lui | le | la
+C Les enfants ? Je ___ donne un livre. | leur | les | lui
+C Marie ? Je ___ connais. | la | lui | leur
+B Je {lui} montre ma maison. | I show him my house.
+B Nous {leur} offrons un cadeau. | We give them a present.
+B Tu {me} prêtes ton stylo ? | Will you lend me your pen?
+F I gave him a book. | Je lui ai donné un livre.
+F She phones them. | Elle leur téléphone.
+K pron | Je parle à ma mère. | Je lui parle.
+K pron | Il écrit à ses amis. | Il leur écrit.
+K pron | Nous donnons un cadeau à Paul. | Nous lui donnons un cadeau.
+
+L y-en | Y et en
+G Y et en | Y remplace un endroit : j'y vais. En remplace « de » et un nom : j'en veux. | Y replaces a place: I go there. En replaces "de" plus a noun: I want some.
+x Tu vas à Lyon ? J'y vais demain. | Are you going to Lyon? I am going there tomorrow.
+x Tu as des frères ? J'en ai deux. | Do you have brothers? I have two.
+W en | some, of it, of them | P | en
+W rien | nothing (with ne) | O | rien
+W penser | to think | V | pense=think,penses=think,pensons=think,pensez=think,pensé=thought
+W avoir besoin de | to need | N | besoin
+W avoir envie de | to feel like, to want | N | envie
+W un projet | a plan, a project | N | projet,projets
+W réfléchir | to think carefully | V | réfléchis=think,réfléchit=thinks,réfléchissons=think
+W revenir | to come back | V | reviens=come back,revient=comes back,revenu=came back
+W boire | to drink | V | bois=drink,boit=drinks,buvons=drink,buvez=drink,boivent=drink,bu=drank
+W un fruit | a fruit | N | fruit,fruits
+P J'ai besoin d'eau et j'en bois beaucoup. | I need water and I drink a lot of it.
+P Des fruits ? J'en mange chaque matin. | Fruit? I eat some every morning.
+P La plage ? J'y vais l'été. | The beach? I go there in summer.
+P J'ai un projet et j'y pense souvent. | I have a plan and I often think about it.
+--
+P J'ai envie de revenir à Lyon. | I feel like going back to Lyon.
+P Mais je dois réfléchir. | But I have to think it over.
+P Je ne veux rien oublier. | I do not want to forget anything.
+Q Qu'est-ce que je mange chaque matin ? | Des fruits | Du pain | Des courses
+Q Quand est-ce que je vais à la plage ? | L'été | L'hiver | Le lundi | La nuit
+Q Qu'est-ce que je bois beaucoup ? | De l'eau | Du café | Rien
+C Des fruits ? J'___ mange. | en | y | les
+C À Paris ? J'___ vais. | y | en | le
+C J'ai besoin ___ eau. | d' | à | en
+B Du café ? Tu {en} veux ? | Coffee? Do you want some?
+B Au parc ? Nous {y} allons. | To the park? We are going there.
+B Elle {boit} de l'eau. | She is drinking water.
+F I often go there. | J'y vais souvent.
+F We drink a lot of it. | Nous en buvons beaucoup.
+K pron | Je vais à l'école. | J'y vais.
+K pron | Il boit du café. | Il en boit.
+K pron | Nous pensons au projet. | Nous y pensons.
+
+L relatifs | Qui, que, où
+G Qui, que, où | Qui est le sujet du verbe. Que est l'objet. Où indique un endroit ou un moment. | Qui is the subject of the verb. Que is the object. Où points to a place or a time.
+x C'est l'ami qui habite ici. | He is the friend who lives here.
+x C'est le livre que je lis. | It is the book that I am reading.
+W une personne | a person | N | personne,personnes
+W une chose | a thing | N | chose,choses
+W un endroit | a place | N | endroit,endroits
+W un programme | a program | N | programme,programmes
+W une application | an app | N | application,applications
+W utiliser | to use | V | utilise=use,utilises=use,utilisons=use,utilisez=use,utilisé=used
+W créer | to create | V | crée=create,crées=create,créons=create,créé=created
+W fonctionner | to work (machines) | V | fonctionne=works,fonctionnent=work,fonctionné=worked
+W bien | well | O | bien
+A une adresse | adresses
+A un numéro | numéros
+A un ordinateur | ordinateurs
+P La bibliothèque est un endroit où je travaille bien. | The library is a place where I work well.
+P Marc est une personne qui aime les ordinateurs. | Marc is a person who likes computers.
+P Il a créé une application que j'utilise chaque matin. | He created an app that I use every morning.
+--
+P C'est un programme qui fonctionne très bien. | It is a program that works very well.
+P Il fait une chose très simple : il garde mes adresses. | It does a very simple thing: it keeps my addresses.
+W simple | simple | A | simple,simples
+Q Où est-ce que je travaille bien ? | À la bibliothèque | À la maison | Au parc | Chez Marc
+Q Qui a créé l'application ? | Marc | Lina | Le professeur | Marie
+Q Qu'est-ce que le programme garde ? | Les adresses | Les clés | Les lettres
+C La personne ___ parle est mon père. | qui | que | où
+C Le livre ___ je lis est bon. | que | qui | où
+C La ville ___ j'habite est belle. | où | que | qui
+B C'est un ami {qui} m'aide souvent. | He is a friend who often helps me.
+B Voici le programme {que} j'ai créé. | Here is the program that I created.
+B C'est le village {où} j'habitais. | It is the village where I used to live.
+F It is a thing that I use. | C'est une chose que j'utilise.
+F She is a person who works a lot. | C'est une personne qui travaille beaucoup.
+K pron | J'utilise l'application. | Je l'utilise.
+K pron | Il crée le programme. | Il le crée.
+K neg | Le programme fonctionne. | Le programme ne fonctionne pas.
+
+L cadeau-marc | Lecture : un cadeau pour Lina
+R C'est bientôt la fête de Lina et Marc cherche un cadeau. | It will soon be Lina's party and Marc is looking for a present.
+R Il la connaît bien : elle aime les livres et la musique. | He knows her well: she likes books and music.
+R Il va au magasin, mais il ne trouve rien. | He goes to the shop, but he finds nothing there.
+R Puis il pense à une chose que Lina utilise chaque matin. | Then he thinks of a thing that Lina uses every morning.
+--
+R Il crée une petite application pour elle. | He creates a little app for her.
+R C'est un programme qui garde ses adresses et ses numéros. | It is a program that keeps her addresses and numbers.
+R Samedi, il le lui montre. Lina est très contente ! | On Saturday, he shows it to her. Lina is very happy!
+Q Qu'est-ce que Lina aime ? | Les livres et la musique | Le sport | La cuisine | Les films
+Q Qu'est-ce que Marc trouve au magasin ? | Rien | Un livre | Un téléphone | Un sac
+Q Qu'est-ce que Marc offre à Lina ? | Une application | Un livre | Un ordinateur | Un chat
+Q Comment est Lina samedi ? | Très contente | Triste | Fatiguée | Calme
+S Écris cinq phrases avec qui, que et où. | 5

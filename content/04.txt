@@ -1,0 +1,165 @@
+U Décrire
+
+L possessifs | Ton, son, notre, leur
+G Possessives | Mon, ton, son (my, your, his or her) go before a masculine noun, ma, ta, sa before a feminine one, and mes, tes, ses before a plural. They agree with the thing owned, not the owner.
+x son frère | his brother, her brother
+x sa sœur | his sister, her sister
+G Plural owners | Notre, votre and leur mean our, your and their. Their plurals are nos, vos and leurs.
+x notre maison, nos chats | our house, our cats
+W ton | your (informal) | O | ton,ta,tes
+W son | his, her | O | son,sa,ses
+W notre | our | O | notre,nos
+W votre | your (formal or plural) | O | votre,vos
+W leur | their | O | leur,leurs
+W voici | here is, here are | O | voici
+W s'appeler | to be called | V | s'=oneself,m'=myself,t'=yourself,appelle=is called,appelles=are called
+W un professeur | a teacher | N | professeur,professeurs
+W un voisin | a neighbour | N | voisin,voisins
+A mon | mes
+P Voici notre maison. | Here is our house.
+P Notre voisin s'appelle Marc. | Our neighbour is called Marc.
+P Il est professeur. | He is a teacher.
+P Ses deux chiens sont grands. | His two dogs are big.
+P Marc et sa sœur aiment beaucoup leur chat. | Marc and his sister like their cat a lot.
+--
+P Comment est-ce que ton professeur s'appelle ? | What is your teacher called?
+P Est-ce que votre maison est grande ? | Is your house big?
+Q Comment s'appelle le voisin ? | Marc | Paul | Lina | Marie
+Q Comment sont les chiens ? | Grands | Petits | Calmes | Fatigués
+Q Qui aime le chat ? | Marc et sa sœur | Marc et son frère | Paul et Marie | Mon père
+C Marie aime ___ père. | son | sa | ses
+C Nous aimons ___ maison. | notre | nos | leur
+C Ils cherchent ___ chats. | leurs | leur | son
+B Comment est-ce que tu {t'}appelles ? | What is your name?
+B Voici {sa} mère. | Here is his mother.
+B Ils jouent avec {leurs} chiens. | They are playing with their dogs.
+E Voici nos voisins. | Here are our neighbours.
+E Ta sœur s'appelle Lina. | Your sister is called Lina.
+F Is this your dog? (informal) | Est-ce que c'est ton chien ?
+F Their house is small. | Leur maison est petite.
+K neg | Il s'appelle Paul. | Il ne s'appelle pas Paul.
+K pl | Voici mon voisin. | Voici mes voisins.
+
+L adjectifs | Beau, nouveau, vieux, bon
+G Before the noun | Beau, bon, nouveau and vieux go before the noun, like grand and petit. They have special feminine forms: belle, bonne, nouvelle, vieille.
+x une belle maison | a beautiful house
+G After the noun | Colours go after the noun and agree with it.
+x une porte bleue | a blue door
+W beau | beautiful, handsome | A | beau,belle,beaux,belles
+W nouveau | new | A | nouveau,nouvelle,nouveaux,nouvelles
+W vieux | old | A | vieux,vieille,vieilles
+W bon | good | A | bon,bonne,bons,bonnes
+W rouge | red | A | rouge,rouges
+W bleu | blue | A | bleu,bleue,bleus,bleues
+W noir | black | A | noir,noire,noirs,noires
+W blanc | white | A | blanc,blanche,blancs,blanches
+W une voiture | a car | N | voiture,voitures
+P Voici la nouvelle voiture de mon père. | Here is my father's new car.
+P Elle est rouge et très belle. | It is red and very beautiful.
+P Mon vieux chien aime la voiture. | My old dog likes the car.
+P Le chien est noir et blanc. | The dog is black and white.
+--
+P Ma sœur a un sac bleu. | My sister has a blue bag.
+P C'est un bon sac. | It is a good bag.
+Q Comment est la voiture ? | Rouge et belle | Bleue et vieille | Noire et petite | Blanche et grande
+Q Qui aime la voiture ? | Le chien | Le père | La sœur | La mère
+Q Qui a un sac bleu ? | La sœur | Le père | Le chien | La mère
+C une voiture ___ | blanche | blanc | blancs
+C une ___ maison | belle | beau | beaux
+C un ___ ami | bon | bonne | bons
+B La porte est {bleue}. | The door is blue.
+B C'est une {vieille} chaise. | It is an old chair.
+B J'ai deux chats {noirs}. | I have two black cats.
+E Notre nouvelle maison est blanche. | Our new house is white.
+E Les vieux livres sont sur la table. | The old books are on the table.
+F He has a red car. | Il a une voiture rouge.
+F She is very beautiful. | Elle est très belle.
+K pl | C'est une bonne voiture. | Ce sont de bonnes voitures.
+K neg | La voiture est nouvelle. | La voiture n'est pas nouvelle.
+
+L nombres | Six à vingt, et l'âge
+G Age | French uses avoir for age: you "have" years.
+x Elle a six ans. | She is six.
+G Asking | Quel âge means "what age".
+x Quel âge est-ce que vous avez ? | How old are you?
+W six | six | O | six
+W sept | seven | O | sept
+W huit | eight | O | huit
+W neuf | nine | O | neuf
+W dix | ten | O | dix
+W vingt | twenty | O | vingt
+W un an | a year (of age) | N | an,ans
+W un âge | an age | N | âge
+A une table | tables
+P Quel âge est-ce que tu as ? | How old are you?
+P J'ai vingt ans. | I am twenty.
+P Mon frère a dix ans et ma sœur a huit ans. | My brother is ten and my sister is eight.
+P Notre chien a sept ans. | Our dog is seven.
+--
+P Et notre chat ? Il a neuf ans ! | And our cat? He is nine!
+P Dans notre maison, il y a six chambres. | In our house, there are six bedrooms.
+Q Quel âge a le frère ? | Dix ans | Huit ans | Vingt ans | Sept ans
+Q Quel âge a le chat ? | Neuf ans | Sept ans | Six ans | Dix ans
+Q Combien de chambres est-ce qu'il y a ? | Six | Sept | Dix | Huit
+C six, sept, ___ | huit | neuf | dix
+C Il ___ dix ans. | a | est | as
+C 20 | vingt | dix | neuf
+B Elle a {huit} ans. | She is eight.
+B J'ai {vingt} stylos. | I have twenty pens.
+B Quel {âge} a ton père ? | How old is your father?
+E Leur voiture a six ans. | Their car is six years old.
+E Il y a neuf chaises et dix tables. | There are nine chairs and ten tables.
+F My sister is seven. | Ma sœur a sept ans.
+F We have eight cats. | Nous avons huit chats.
+K neg | J'ai dix ans. | Je n'ai pas dix ans.
+K q | Vous avez vingt ans. | Est-ce que vous avez vingt ans ?
+
+L heure | L'heure et les jours
+G Time | Il est means "it is" for the time. Heure means hour or o'clock.
+x Il est huit heures. | It is eight o'clock.
+G Days | Le before a day means "every".
+x Le lundi, je travaille. | On Mondays, I work.
+W une heure | an hour, o'clock | N | heure,heures
+W lundi | Monday | N | lundi
+W samedi | Saturday | N | samedi
+W dimanche | Sunday | N | dimanche
+W aujourd'hui | today | O | aujourd'hui
+W un cours | a class | N | cours
+W une université | a university | N | université
+W la nuit | the night, at night | N | nuit
+P Aujourd'hui, c'est lundi. | Today is Monday.
+P J'ai un cours à huit heures à l'université. | I have a class at eight o'clock at the university.
+P Le samedi et le dimanche, je ne travaille pas. | On Saturdays and Sundays, I do not work.
+P La nuit, je n'étudie pas. | At night, I do not study.
+--
+P Il est neuf heures et je ne suis pas à l'université ! | It is nine o'clock and I am not at the university!
+Q À quelle heure est le cours ? | À huit heures | À neuf heures | À dix heures | À six heures
+Q Quand est-ce que je ne travaille pas ? | Le samedi et le dimanche | Le lundi | Aujourd'hui | À huit heures
+Q Quand est-ce que je n'étudie pas ? | La nuit | Le lundi | À huit heures | Aujourd'hui
+C Il ___ six heures. | est | a | as
+C J'ai un cours ___ dix heures. | à | de | a
+C samedi, ___, lundi | dimanche | samedi | aujourd'hui
+B Il est {dix} heures. | It is ten o'clock.
+B {Aujourd'hui}, nous ne travaillons pas. | Today, we are not working.
+B Il est quelle {heure} ? | What time is it?
+E Le samedi, mes amis jouent. | On Saturdays, my friends play.
+E Votre cours est à six heures. | Your class is at six o'clock.
+F Today is Sunday. | Aujourd'hui, c'est dimanche.
+F I study at night. | J'étudie la nuit.
+K q | Tu as un cours aujourd'hui. | Est-ce que tu as un cours aujourd'hui ?
+K neg | Nous étudions le dimanche. | Nous n'étudions pas le dimanche.
+
+L semaine-paul | Lecture : la semaine de Paul
+R Je m'appelle Paul et j'ai vingt ans. | My name is Paul and I am twenty.
+R J'étudie l'informatique à l'université. | I study computer science at the university.
+R Le lundi, j'ai un cours à huit heures. | On Mondays, I have a class at eight o'clock.
+R Mon professeur s'appelle Marc. | My teacher is called Marc.
+R Il est vieux, mais il est très bon. | He is old, but he is very good.
+--
+R Le samedi, je joue avec mes amis. | On Saturdays, I play with my friends.
+R Le dimanche, je ne travaille pas et je regarde des films. | On Sundays, I do not work and I watch films.
+Q Quel âge a Paul ? | Vingt ans | Dix ans | Huit ans | Neuf ans
+Q Qu'est-ce que Paul étudie ? | L'informatique | Le français | La musique | L'anglais
+Q Comment est le professeur ? | Vieux et très bon | Nouveau et bon | Vieux et calme | Grand et fatigué
+Q Quand est-ce que Paul joue ? | Le samedi | Le lundi | Le dimanche | La nuit
+S Écris cinq phrases : ton âge, ton université et ta semaine. | 5
