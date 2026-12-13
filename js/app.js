@@ -60,9 +60,10 @@ const TEXT = {
   next: ["Continue", "Continuer"], check: ["Check", "Vérifier"], close: ["✕ Close", "✕ Fermer"],
   start: ["Start", "Commencer"], again: ["Practise again", "Recommencer"], markDone: ["Mark as done", "Marquer comme fait"],
   markUndone: ["Mark as not done", "Marquer comme non fait"], back: ["Back to the course", "Retour au cours"],
-  done: ["Lesson done", "Leçon terminée"], notYet: ["Not yet", "Pas encore"], retry: ["Try again", "Réessayer"],
+  done: ["Lesson done", "Leçon terminée"], notYet: ["Not yet", "Pas encore"], retry: ["Start over", "Recommencer"],
   following: ["Next lesson", "Leçon suivante"], finish: ["Finish", "Terminer"], right: ["Correct", "Correct"],
-  wrong: ["Not quite", "Pas tout à fait"], wrote: ["You wrote", "Tu as écrit"], answer: ["Answer", "Réponse"],
+  wrong: ["Not quite", "Pas tout à fait"], wrote: ["You wrote", "Tu as écrit"], answer: ["Answer", "Réponse"], yours: ["Your answer", "Ta réponse"],
+  mistakes: ["Mistakes", "Erreurs"],
   read: ["Read. Tap a sentence for its meaning.", "Lis. Touche une phrase pour le sens."],
   blank: ["Fill in the missing word", "Complète la phrase"], toEnglish: ["Translate into English", "Traduis en anglais"],
   toFrench: ["Translate into French", "Traduis en français"], english: ["In English", "En anglais"],
@@ -281,7 +282,7 @@ function multipleChoice(item, grade, next) {
   const options = shuffle(item.options).map((text) => {
     const option = el("button", { type: "button", className: "option", textContent: text });
     option.onclick = () => {
-      grade(text === answer);
+      grade(text === answer, text);
       for (const other of options) {
         other.disabled = true;
         if (other.textContent === answer) other.classList.add("is-right");
@@ -327,7 +328,7 @@ const SCREENS = {
         body: [fr("h2", item.from), input],
         check: (value) => {
           const right = item.fr.some((answer) => exactFrench(answer) === exactFrench(value));
-          grade(right);
+          grade(right, value);
           return [verdict(right), ...(right ? [] : [...correction(value, item.fr, "fr", exactFrench), slip(value, item.fr, exactFrench)])];
         },
       }),
@@ -350,7 +351,7 @@ const SCREENS = {
           stage ? swap("p", "hint", say("english"), item.en) : el("p", { textContent: item.en })],
         check: (value) => {
           const right = exactFrench(value) === exactFrench(item.answer);
-          grade(right);
+          grade(right, value);
           input.classList.add(right ? "is-right" : "is-wrong");
           return [verdict(right), right ? null : el("p", {}, `${say("answer")} : `, fr("strong", item.answer)),
             right ? null : slip(value, [item.answer], exactFrench)];
@@ -369,7 +370,7 @@ const SCREENS = {
         body: [fr("h2", item.fr), input],
         check: (value) => {
           const right = item.en.some((answer) => exactEnglish(answer) === exactEnglish(value));
-          grade(right);
+          grade(right, value);
           return [verdict(right), ...(right ? [] : [...correction(value, item.en, "en", exactEnglish), slip(value, item.en, exactEnglish)])];
         },
       }),
@@ -386,7 +387,7 @@ const SCREENS = {
         body: [el("h2", { textContent: item.en }), input],
         check: (value) => {
           const right = item.fr.some((answer) => exactFrench(answer) === exactFrench(value));
-          grade(right);
+          grade(right, value);
           return [verdict(right), ...(right ? [] : [...correction(value, item.fr, "fr", exactFrench), slip(value, item.fr, exactFrench)])];
         },
       }),
@@ -466,12 +467,20 @@ function center(stage) {
   stage.style.marginTop = `${Math.max(0, margin)}px`;
 }
 
+/** What was asked, what was typed or picked, and what was right. */
+function missed({ kind, item }, yours) {
+  const question = item.q ?? (kind === "toFrench" ? item.en : kind === "rewrite" ? item.from : item.fr);
+  const answer = { choose: () => item.options[0], blank: () => item.answer, toEnglish: () => item.en[0] }[kind];
+  return { question, yours, answer: answer ? answer() : item.fr[0] };
+}
+
 /**
- * Shows one screen at a time. A missed question comes back at the end until it is
- * answered correctly. The score counts first attempts only.
+ * Shows one screen at a time, once each. When the last one is done, hands over the
+ * score and the questions that were missed.
  */
 function runSteps(steps, exit, finished) {
   const queue = [...steps];
+  const misses = [];
   const total = steps.filter((s) => s.graded).length;
   let right = 0;
   let seen = 0;
@@ -479,14 +488,14 @@ function runSteps(steps, exit, finished) {
   const stage = el("div", { className: "stage" });
   const show = () => {
     const step = queue.shift();
-    if (!step) return finished(total ? right / total : 1);
+    if (!step) return finished(total ? right / total : 1, misses);
     bar.style.width = `${(seen / (seen + queue.length + 1)) * 100}%`;
     let graded = false;
-    const grade = (correct) => {
+    const grade = (correct, yours) => {
       if (graded) return;
       graded = true;
-      if (correct && !step.again) right++;
-      if (!correct) queue.push({ ...step, again: true });
+      if (correct) right++;
+      else misses.push(missed(step, yours));
     };
     const next = () => { seen++; show(); scrollTo(0, 0); };
     stage.replaceChildren(...SCREENS[step.kind](step, next, grade));
@@ -529,14 +538,23 @@ function lessonPage(id) {
   stage = lesson.stage;
   const done = doneLessons().has(lesson.id);
 
-  const begin = () => runSteps(stepsFor(lesson), exit, (score) => {
+  const begin = () => runSteps(stepsFor(lesson), exit, (score, misses) => {
     const passed = score >= PASS;
+    document.documentElement.style.fontSize = "";
+    const colon = stage ? " :" : ":";
     if (passed) setDone(lesson.id, true);
     const following = allLessons()[allLessons().indexOf(lesson) + 1];
-    main.replaceChildren(el("div", { className: "stage centered" },
+    main.replaceChildren(el("div", { className: "stage centered results" },
       el("h1", { textContent: say(passed ? "done" : "notYet") }),
-      el("p", { textContent: `${Math.round(score * 100)}% right on the first try.` +
+      el("p", { textContent: `${Math.floor(score * 100)}% right.` +
         (passed ? "" : ` You need ${PASS * 100}% to move on.`) }),
+      misses.length ? eyebrow(say("mistakes")) : "",
+      misses.length
+        ? el("ul", { className: "pairs" }, ...misses.map((miss) => el("li", {},
+          el("strong", { textContent: miss.question }),
+          el("span", { textContent: `${say("yours")}${colon} ${miss.yours}` }),
+          el("span", {}, `${say("answer")}${colon} `, el("b", { textContent: miss.answer })))))
+        : "",
       passed
         ? button(say(following ? "following" : "back"), () => { location.hash = following ? `#/lesson/${following.id}` : "#/"; })
         : button(say("retry"), begin),

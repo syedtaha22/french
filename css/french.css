@@ -35,6 +35,8 @@ button.btn[hidden] { display: none; }
 .pairs span { color: var(--muted); }
 .pairs em { margin-top: 0.35rem; }
 .pairs small { color: var(--muted); }
+.results { padding-bottom: 2rem; }
+.results .pairs { align-self: stretch; text-align: left; }
 
 .options { display: flex; flex-direction: column; gap: 0.7rem; }
 .option {
