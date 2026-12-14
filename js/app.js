@@ -15,9 +15,41 @@ const button = (text, onclick, style = "btn-fill") =>
 const link = (text, onclick) => el("button", { type: "button", className: "text-link", textContent: text, onclick });
 const eyebrow = (text) => el("p", { className: "eyebrow", textContent: text });
 const shuffle = (list) => list.map((item) => [Math.random(), item]).sort((a, b) => a[0] - b[0]).map((pair) => pair[1]);
+const canSpeak = "speechSynthesis" in window;
+const SPEAKER = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>';
+let speaking = null;
+function hush() {
+  if (canSpeak) speechSynthesis.cancel();
+  speaking?.classList.remove("is-speaking");
+  speaking = null;
+}
+/** Reads French aloud with the device's own voice. Tapping it again stops. */
+function speaker(...sentences) {
+  if (!canSpeak) return "";
+  const node = el("button", { type: "button", className: "speak", innerHTML: SPEAKER });
+  node.setAttribute("aria-label", "Écouter");
+  node.onclick = () => {
+    const stop = speaking === node;
+    hush();
+    if (stop) return;
+    speaking = node;
+    node.classList.add("is-speaking");
+    const voice = speechSynthesis.getVoices().find((v) => v.lang.startsWith("fr"));
+    // One utterance per sentence: some browsers cut long ones off.
+    sentences.forEach((text, i) => {
+      const utterance = new SpeechSynthesisUtterance(text);
+      utterance.lang = "fr-FR";
+      if (voice) utterance.voice = voice;
+      if (i === sentences.length - 1) utterance.onend = () => { if (speaking === node) hush(); };
+      speechSynthesis.speak(utterance);
+    });
+  };
+  return node;
+}
 /** A list of French lines, each with its English underneath. */
 const pairs = (list) =>
-  el("ul", { className: "pairs" }, ...list.map(([f, e]) => el("li", {}, fr("strong", f), el("span", { textContent: e }))));
+  el("ul", { className: "pairs" }, ...list.map(([f, e]) =>
+    el("li", { className: "spoken" }, fr("strong", f), el("span", { textContent: e }), speaker(f))));
 
 function doneLessons() {
   try {
@@ -231,7 +263,8 @@ function typedQuestion({ input, check, next, body }) {
   return form;
 }
 
-const verdict = (right) => el("p", { className: right ? "good" : "bad", textContent: say(right ? "right" : "wrong") });
+const verdict = (right, french) => el("p", { className: right ? "good" : "bad" },
+  say(right ? "right" : "wrong"), french ? speaker(french) : "");
 
 /**
  * A passage as running paragraphs. Tapping a sentence shows its English underneath the
@@ -262,7 +295,8 @@ function story(paragraphs, words = []) {
         shown?.classList.add("is-shown");
         note.hidden = !shown;
         const meanings = [...found].map(([form, w]) => `${form} = ${w.meanings?.[form] ?? w.en}`).join(" · ");
-        note.replaceChildren(...[el("p", { textContent: english }),
+        hush();
+        note.replaceChildren(...[el("p", {}, english, speaker(french)),
           meanings ? el("small", { textContent: meanings }) : null].filter(Boolean));
       };
       part.onkeydown = (e) => {
@@ -301,19 +335,19 @@ const SCREENS = {
     el("h2", { textContent: card.title }),
     card.english ? swap("p", "", card.text, card.english) : el("p", { textContent: card.text }),
     stage >= 2
-      ? el("ul", { className: "pairs" }, ...card.examples.map(([f, e]) => el("li", {}, swap("strong", "", f, e))))
+      ? el("ul", { className: "pairs" }, ...card.examples.map(([f, e]) => el("li", { className: "spoken" }, swap("strong", "", f, e), speaker(f))))
       : pairs(card.examples),
     button(say("next"), next),
   ],
 
   passage: ({ text, words }, next) => [
-    label("read"),
+    el("div", { className: "read-top" }, label("read"), speaker(...text.flat().map(([french]) => french))),
     story(text, words),
     button(say("next"), next),
   ],
 
   read: ({ text }, next) => [
-    label("read"),
+    el("div", { className: "read-top" }, label("read"), speaker(...text.flat().map(([french]) => french))),
     story(text),
     button(say("next"), next),
   ],
@@ -325,11 +359,11 @@ const SCREENS = {
       typedQuestion({
         input,
         next,
-        body: [fr("h2", item.from), input],
+        body: [el("h2", {}, fr("span", item.from), speaker(item.from)), input],
         check: (value) => {
           const right = item.fr.some((answer) => exactFrench(answer) === exactFrench(value));
           grade(right, value);
-          return [verdict(right), ...(right ? [] : [...correction(value, item.fr, "fr", exactFrench), slip(value, item.fr, exactFrench)])];
+          return [verdict(right, item.fr[0]), ...(right ? [] : [...correction(value, item.fr, "fr", exactFrench), slip(value, item.fr, exactFrench)])];
         },
       }),
     ];
@@ -353,7 +387,7 @@ const SCREENS = {
           const right = exactFrench(value) === exactFrench(item.answer);
           grade(right, value);
           input.classList.add(right ? "is-right" : "is-wrong");
-          return [verdict(right), right ? null : el("p", {}, `${say("answer")} : `, fr("strong", item.answer)),
+          return [verdict(right, item.fr.replace("___", item.answer)), right ? null : el("p", {}, `${say("answer")} : `, fr("strong", item.answer)),
             right ? null : slip(value, [item.answer], exactFrench)];
         },
       }),
@@ -367,7 +401,7 @@ const SCREENS = {
       typedQuestion({
         input,
         next,
-        body: [fr("h2", item.fr), input],
+        body: [el("h2", {}, fr("span", item.fr), speaker(item.fr)), input],
         check: (value) => {
           const right = item.en.some((answer) => exactEnglish(answer) === exactEnglish(value));
           grade(right, value);
@@ -388,7 +422,7 @@ const SCREENS = {
         check: (value) => {
           const right = item.fr.some((answer) => exactFrench(answer) === exactFrench(value));
           grade(right, value);
-          return [verdict(right), ...(right ? [] : [...correction(value, item.fr, "fr", exactFrench), slip(value, item.fr, exactFrench)])];
+          return [verdict(right, item.fr[0]), ...(right ? [] : [...correction(value, item.fr, "fr", exactFrench), slip(value, item.fr, exactFrench)])];
         },
       }),
     ];
@@ -487,6 +521,7 @@ function runSteps(steps, exit, finished) {
   const bar = el("div", { className: "progress-fill" });
   const stage = el("div", { className: "stage" });
   const show = () => {
+    hush();
     const step = queue.shift();
     if (!step) return finished(total ? right / total : 1, misses);
     bar.style.width = `${(seen / (seen + queue.length + 1)) * 100}%`;
@@ -637,7 +672,7 @@ function wordsPage(name) {
     el("a", { className: "back", href: "#/words", textContent: `← ${say("myWords")}` }),
     el("div", { className: "word-card" },
       eyebrow(say(kind)),
-      fr("h1", word.fr),
+      el("h1", {}, fr("span", word.fr), speaker(word.fr)),
       el("p", { textContent: word.en })),
     word.table.length ? eyebrow(say("forms")) : "",
     word.table.length
@@ -646,7 +681,7 @@ function wordsPage(name) {
       : "",
     eyebrow(say("examples")),
     el("ul", { className: "examples" }, ...examples.slice(0, 6).map(([f, e]) =>
-      el("li", {}, pickedOut(f), el("small", { textContent: e })))),
+      el("li", { className: "spoken" }, pickedOut(f), el("small", { textContent: e }), speaker(f)))),
     button(say("practise"), practise)));
 }
 
@@ -668,11 +703,26 @@ async function route() {
   }
   // Only lesson screens are shrunk to fit. Lists keep their full size.
   document.documentElement.style.fontSize = "";
+  // The footer belongs to the main screen only.
+  document.querySelector(".site-footer").hidden = page === "lesson" || page === "words";
   if (page === "lesson") lessonPage(id);
   else if (page === "words") wordsPage(id && decodeURIComponent(id));
   else coursePage();
   scrollTo(0, 0);
 }
 
-addEventListener("hashchange", route);
+/**
+ * version.txt is filled in with the commit's hash when GitHub Pages builds the site.
+ * Anywhere else it holds no hash, and nothing is shown.
+ */
+async function showCommit() {
+  const text = await fetch("version.txt", { cache: "no-store" }).then((r) => r.text()).catch(() => "");
+  const hash = text.match(/^[0-9a-f]{40}$/m)?.[0];
+  if (!hash) return;
+  document.getElementById("commit").replaceChildren(" · ",
+    el("a", { href: `https://github.com/syedtaha22/french/commit/${hash}`, textContent: hash.slice(0, 7) }));
+}
+
+addEventListener("hashchange", () => { hush(); route(); });
+showCommit();
 route();

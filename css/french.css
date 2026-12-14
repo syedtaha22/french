@@ -187,6 +187,17 @@ input.field, textarea.field { font-size: max(16px, 1rem); }
 
 /* Text that can be tapped for its English. */
 .swap { cursor: pointer; }
+
+.speak { display: inline-flex; vertical-align: middle; border: 0; background: none; padding: 0.4rem; margin: -0.4rem 0 -0.4rem 0.25rem; color: var(--muted); cursor: pointer; }
+.speak:hover, .speak.is-speaking { color: var(--accent); }
+.read-top { display: flex; align-items: center; justify-content: space-between; gap: 0.8rem; }
+.read-top .eyebrow { margin: 0; }
+.read-top { margin-bottom: 0.6rem; }
+li.spoken { position: relative; }
+.pairs li.spoken { padding-right: 2.4rem; }
+.examples li.spoken { padding-right: 3rem; }
+li.spoken > .speak { position: absolute; right: 0; top: 50%; transform: translateY(-50%); margin: 0; }
+.examples li.spoken > .speak { right: 0.4rem; }
 .hint { color: var(--muted); text-decoration: underline dotted; }
 
 /* The course, one unit per row. */
